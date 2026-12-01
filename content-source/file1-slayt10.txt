@@ -1,0 +1,199 @@
+﻿=== ppt/slides/slide1.xml
+TİCARET HUKUKU BİLGİSİ 
+Şirket Kavramı ve Unsurları
+=== ppt/slides/slide2.xml
+ Şirket Kavramı ve Tanımı
+Şirketler, iktisadi yani kazanç paylaşma amacı ile kurulan kişi birlikleridir.
+Şirket, iki ya da daha fazla kişinin emeklerini ve mallarını ortak bir amaca erişmek üzere birleştirmeyi üstlendikleri sözleşmedir.
+Şirketin tanımında beş unsura yer verilir. Bu unsurlar «kişi, sözleşme, sermaye, ortak amaç ve birlikte çaba»dır.
+=== ppt/slides/slide3.xml
+ Şirketin Unsurları
+Kişi
+Sermaye
+Amaç
+Sözleşme
+Birlikte çaba ve çalışma (Affectio Societatis)
+=== ppt/slides/slide4.xml
+ Kişi
+Şirketler kural olarak en az iki kişiden oluşur. Örneğin bir adi şirket, kollektif veya (adi) komandit şirket asgari iki kişi ile kurulabilir (TBK md. 620; TTK md. 211, 304). Kooperatifin en az kurucu sayısı yedi (Koop.  md. 2) ; sermayesi paylara bölünmüş komandit şirketinki ise beştir (TTK md. 568, f. 2). Diğer yandan, anonim şirket veya limited şirketin bir kişiyle kurulabilmesine de imkan tanınmıştır (TTK md. 338, f. 1; TTK md. 573, f. 1). Üst sınır sadece limited şirket bakımından öngörülmüştür. Limited şirket en fazla elli (50) ortağa sahip olabilir (TTK md. 574, f. 1). 
+=== ppt/slides/slide5.xml
+ Sözleşme 
+Şirket, bir sözleşmedir. Ancak şirket sözleşmesi iki taraflı sözleşmelerden farklıdır. Şöyle ki satım, kira gibi sözleşmelerde iki taraf vardır ve bunlar karşılıklı borç altına girerler (Değişim sözleşmeleri). Buna karşın şirket sözleşmesinde iradeler birbirine zıt değil aynı yöndedir. Bu bakımdan şirket sözleşmeleri birleşme sözleşmeleri grubuna girer. Bu nedenle borçlar hukuku sözleşmelerine ilişkin ilke ve kurallar şirket sözleşmelerine doğrudan doğruya uygulanamaz. 
+Şirket sözleşmesi adi şirket bakımından şekle bağlı değilken (md. 620 vd. ) ticaret şirketleri yazılı şekle tabidir (TTK md. 212, md. 305, f. 1, md. 335, md. 566, f. 1, md. 575, f. 1). Bunun sonucu ticaret şirketlerinde sözleşmenin asgari içeriğin de kanunda belirtilmiştir. Adi ortaklıkta böyle bir asgari içerik yoktur.
+=== ppt/slides/slide6.xml
+ Sermaye
+Şirket, amacına ulaşabilmesi için, sermayeye ihtiyaç duyar. 
+Her ortağın koymayı üstlendiği sermaye miktarına sermaye payı adı verilir.
+Şirkete nakdi, ayni ve emek sermaye olarak getirilebilir. 
+Nakdi sermaye para, alacak ve kıymetli evraktan oluşur. 
+Ayni sermaye taşınır ve taşınmaz mallar, fikri ve sınaî haklar (marka, patent, tasarım, faydalı model) ile haklı olarak kullanılan devredilebilir elektronik ortamlar, alanlar, adlar ve işaretler gibi değerlerden oluşur. 
+Şahsi emek, ticari itibar, teknik bilgi (know-how), müşteri portföyü ve iş tecrübesi ise emek sermayesini oluşturmaktadır. 
+=== ppt/slides/slide7.xml
+Sermaye
+Her tür sermaye her tip şirkete getirilemez. 
+Anonim ve limited şirkete emek ve ticari itibar  sermaye olarak getirilemez. Zira, emeğin değerini objektif olarak  belirleyebilmek çok zordur.  Ayrıca emeği gerçek anlamda bilançolaştırmak da mümkün değildir. Buna karşın adi ve kollektif şirketlere emek de dahil olmak üzere her türlü sermaye getirilebilir. Komandit şirketlerde komanditer ortak aynen anonim ve limited şirket ortağı gibi; komandite ortak ise kollektif şirket ortağı gibi sermaye getirebilir. 
+=== ppt/slides/slide8.xml
+Sermaye
+Sermaye miktarı bakımından bazı şirketlerde kanunen asgari limit getirilmiştir. Anonim şirketin kurulması için minimum 250.000 TL; limited şirketin kurulabilmesi için ise en az 50.000 TL getirilmelidir (TTK md. 332; md. 580, f. 1). Bu rakamlar Bakanlar Kurulunca artırılabilir. Kollektif, (adi) komandit şirketler, bir ticari işletme işletmek için kurulduğundan sermayenin en azından bir ticari işletme oluşturacak seviyede olması gerekir. 
+=== ppt/slides/slide9.xml
+Ortak Amaç
+Şirketin kuruluş ve varlık gayesi kazanç elde edip bunu ortaklara dağıtmaktır. Kazanç elde etme ve paylaşma amacı şirketin esaslı unsurudur. Bu husus şirketi dernek ve vakıftan ayırır.
+Kollektif ve komandit şirketlerde amaç bir ticari işletme işletmektir. Dolayısıyla bir esnaf işletmesi işletmek amacıyla kollektif veya komandit şirket kurulamaz. Anonim ve limited şirketler ise her türlü iktisadi amaçla kurulabilir.
+=== ppt/slides/slide10.xml
+Birlikte Çalışma (Affectio Societatis) unsuru
+Kanunda öngörülmeyen ama doktrinde kabul edilmiş bir unsurdur. Buna ortak amaç uğruna birlikte çaba unsuru da denir. Bir başka deyişle, her bir ortak şirket amacının gerçekleşmesi için belli bir çaba ortaya koymalıdır ve gayret göstermelidir. Bu unsur şahıs şirketi olan adi, kollektif ve komandit şirkette güçlü, sermaye şirketi olan anonim ve limited şirkette zayıftır.
+Ortakların şirketle rekabet etmemesi, şirket işlerinin dikkat ve özenle görülmesi, şirketin ortaklarca denetlenmesi ortak çalışma iradesine ilişkin unsurun yansımalarıdır. 
+=== ppt/slides/slide11.xml
+Türk Hukukunda Şirketlerin Düzenlenişi ve Sınıflandırılması
+Türk hukukunda şirketler TBK, TTK ve özel kanunlarda düzenlenmiştir. 
+TBK’da düzenlenen şirket adi şirkettir (md. 620-645). Adi şirketin tüzel kişiliği yoktur. O yüzden kuruluşu formalitelere bağlı değildir. 
+TTK’nda düzenlenenler ise bu kanunun ikinci kitabında yer alan şirket tipleridir. Bunlar kollektif, komandit, anonim, limited şirketlerdir. Bu şirketlere ticaret şirketleri adı verilmektedir. 
+Türk hukukunda şirketler özel kanunlarda da düzenlenmiştir. Şirketlerin özel kanunlarda düzenlendiği alanlar özellikle sermaye piyasası, özel sigortacılık ve bankacılıktır (Sermaye Piyasası Kanunu (SPK), Sigortacılık Kanunu, Bankacılık Kanunu). Bunların dışındaki alanlarda da şirketle ilgili düzenlemeler öngören özel kanunlar vardır. Örneğin Kooperatifler Kanunu gibi. 
+=== ppt/slides/slide12.xml
+Tüzel Kişiliğin Bulunup Bulunmamasına Göre Şirket Türleri
+TTK’nda ticaret şirketleri (md. 124) ile özel kanunlarda düzenlenen şirketler (genellikle) tüzel kişiliğe sahiptir. Örneğin, bankalar, sigorta şirketleri, yatırım ortaklıkları birer anonim şirket olarak tüzel kişiliğe sahip ticaret şirketleridir. 
+TBK’da düzenlenen adi şirketin tüzel kişiliği yoktur. Bundan başka TTK’nda düzenlenmiş olan donatma iştiraki, yapı ortaklığının; Vergi Usul Kanunu’nda düzenlenmiş olan iş ortaklığının da (joint venture) tüzel kişiliği bulunmaz. 
+=== ppt/slides/slide13.xml
+Şahıs veya Sermaye Şirketi Olmalarına Göre Şirketler
+Şirketler şahıs veya sermaye unsurunun ön plana çıkmasına göre, şahıs ve sermaye şirketi şeklinde bir ayırıma tabi tutulurlar. 
+=== ppt/slides/slide14.xml
+Şahıs Şirketleri 
+Türk hukukunda adi, kollektif ve (adi) komandit şirket şahıs şirketi olarak nitelendirilirler (TTK md. 124, f. 2). Şahıs şirketlerinden maksat ortakların kimliklerinin önemli rol oynaması, sermaye unsurunun belirleyici olmamasıdır. Şahıs şirketlerinde ortaklar arasında güven önemlidir ve ortaklık esasen güven ilişkisine dayalı olarak kurulur. Ortak sayısı azdır. 
+Ortaklar şirket borçlarından dolayı kişisel ve sınırsız sorumluluk taşırlar. 
+Şahıs şirketlerinde şirketin yönetimi ve temsili genellikle tüm ortaklara aittir. Kararlar oy birliği ile alınır. Şirket sözleşmesi ancak oy birliği ile alınacak bir kararla değiştirilebilir. Ortaklar arası ilişkiler karşılıklı güvene dayalı olduğu için, içlerinden birinin ölümü, iflası veya fiil ehliyetini kaybetmesi kural olarak şirketin sona ermesine yol açar. 
+=== ppt/slides/slide15.xml
+Sermaye Şirketleri
+Anonim, limited ve paylı komandit şirket Türk hukukunda sermaye şirketi olarak vasıflandırılırlar (TTK md. 124, f. 2). Sermaye şirketlerinde kişi unsurundan ziyade sermaye unsuru ön plandadır. Bu tür şirketlerin kanunen belirlenen asgari bir sermayeleri bulunması zorunludur. Bu miktar örneğin anonim şirket için 250.000; limited şirket için 50.000 TL’dır. 
+Sermaye şirketlerinde alacaklılar ortakların malvarlığına başvuramaz. Ortakların şirket borçlarından dolayı kişisel sorumluluğu yoktur. 
+=== ppt/slides/slide16.xml
+Sermaye Şirketleri
+Sermaye şirketlerinde ortakların hak ve borçları şirkete getirmeyi taahhüt ettikleri sermayeye göre belirlenir. Ortak ne kadar çok sermaye taahhüt etmişse, elde edilen kardan o derece fazla talep etme ve aynı zamanda oy hakkının fazla olmasına bağlı olarak şirketin yönetimine katılma imkânı elde eder. 
+Sermaye şirketlerinde yönetim ve temsil organlara bırakılmıştır. Ortakların ölümü, fiil ehliyetini kaybetmesi veya iflası kural olarak şirketin devamını veya varlığını etkilemez. 
+=== ppt/slides/slide17.xml
+Ortakların Sorumluluğuna Göre Şirketler
+Sınırlı Sorumluluk Getiren Şirketler
+Anonim, limited ve kooperatif şirketlerde sınırlı sorumluluk esası geçerlidir. Komandit şirketlerde ise komanditer ortağa sınırlı sorumluluk yüklenmiştir. 
+Sınırlı sorumluluk esasına göre, ortaklar şirkete koymayı taahhüt ettikleri sermayeden yerine getirmedikleri oranında sorumluluk taşırlar. Şayet ortak şirkete getirmeyi taahhüt etmiş olduğu sermayeyi yerine getirmişse, herhangi bir sorumluluğu kalmamıştır. Eğer ortak sermaye borcunun bir kısmını ödemiş bir kısmını ödememişse ödemediği miktarda sorumlu olur. 
+=== ppt/slides/slide18.xml
+Ortakların Sorumluluğuna Göre Şirketler
+Sınırsız Sorumluluk Getiren Şirketler
+Şahıs şirketlerinde şirket borçlarından dolayı sınırsız sorumluluk esası geçerlidir. Dolayısıyla adi, kollektif ve komandit şirketlerde (yalnızca komandite ortak için) bu sorumluluk şekli geçerlidir. 
+Adi ve kollektif şirkette tüm ortaklar, komandit şirketlerde komandite ortak, şirket borçlarından dolayı alacaklılara karşı tüm malvarlığı ile sorumludur. Ortakların getirdiği sermayenin niteliği ve miktarı bu konuda önemli değildir (sınırsız sorumluluk). Komandit şirketlerde komanditer ortağın sorumluluğu taahhüt etmiş olduğu sermaye miktarı ile sınırlıdır. 
+=== ppt/slides/slide19.xml
+Ortakların Sorumluluğuna Göre Şirketler
+Adi şirketlerde alacaklılar, şirketin borçlarından dolayı ortakların malvarlığına doğrudan doğruya başvurabilirler. Çünkü bu şirkette ortaklar birinci derecede sorumludurlar. 
+Kollektif şirkette ortakların ve komandit şirkette komandite ortağın malvarlığına doğrudan doğruya başvurulması mümkün değildir. Şirket borcu için ilk önce şirket malvarlığına müracaat edilmesi ve alacağın şirket tüzel kişiliğinin malvarlığından tahsil edilmeye çalışması gerekir. Eğer alacak şirket malvarlığından elde edilemezse, ancak ondan sonra ortakların malvarlığına müracaat edebilirler. Buna ortakların ikinci derecede sorumluluğu adı verilir. 
+=== ppt/slides/slide20.xml
+ADİ ŞİRKET
+TBK md. 620, f. 1’den hareketle adi şirket, iki veya daha fazla kişinin ortak bir amaca ulaşmak için mal veya emeğini bir araya getirmeleriyle oluşan ortaklıktır. 
+=== ppt/slides/slide21.xml
+ Ortaklar
+Adi şirket en az iki kişi ile kurulur. Ortaklar gerçek kişi veya tüzel kişi olabilir.
+Adi şirkette ortak sayısının üst sınırı yoktur. Dolayısıyla, çok sayıda kişi adi şirkete ortak olabilir. Ancak adi şirket şahıs ortaklığı olduğu için ortaklık ilişkisinin tesisi ve ortaklığın işleyişi karşılıklı güvene dayanmaktadır. Bu nedenle uygulamada ortak sayısı üç veya dördü pek aşmaz. 
+=== ppt/slides/slide22.xml
+Sözleşme
+Adi şirket şekle tabi olmayan bir sözleşme ile kurulur. Buna göre sözleşme sözlü veya yazılı şekilde yapılabilir. Kanun bu konuda belirli şekil şartı öngörmemiştir. Ancak şirkete taşınmaz veya motorlu taşıt gibi devri şekle tabi bir ayın sermaye olarak konuluyorsa resmi yazılı şekil gerekebilir.
+=== ppt/slides/slide23.xml
+Sermaye
+Adi şirkete ortaklar mal veya emeğini sermaye olarak getirirler. Sermayenin niteliği konusunda adi şirketlerde bir sınırlama yoktur. Her ortak, para, alacak veya başka bir mal ya da emek olarak, ortaklığa bir katılım payı koymakla yükümlüdür (TBK.m.621).
+Ortakların hangi miktar veya oranda sermaye getireceği sözleşmede belirtilmemişse her bir ortak eşit miktarda sermaye getirmelidir (BK md. 621, f. 2). 
+=== ppt/slides/slide24.xml
+Sermaye
+Ortaklar şirkete koydukları malvarlığı değerleri üzerinde, tek başlarına sahip oldukları mülkiyet gibi hakları yitirirler ve sermaye olarak konulan varlıklar tüm ortaklara ait olur. 
+Bu, elbirliği ortaklığıdır (iştirak halinde mülkiyet). Ancak taraflar bunun aksini yani paylı mülkiyeti de kararlaştırabilirler.
+=== ppt/slides/slide25.xml
+ Adi Şirketin Kuruluşu
+Adi şirketin kuruluşu herhangi bir şekle tabi değildir. Kurucular adi şirketi ister sözlü ister yazılı bir sözleşmeyle kurabilirler. Adi şirketin kuruluşu sonucunda herhangi bir tüzel kişilik ortaya çıkmaz. 
+Adi şirket tüzel kişi olmadığı için hak ve borçların sahibi olamaz; ortaklar hak ve borç sahibidir. Adi şirketin hak ve fiil ehliyeti yoktur. 
+Ticari işletme işleten adi şirketlerde her bir ortak tacir sıfatını kazanır (TTK md. 12, f. 1) ve bunlar adına ticari işletmenin ticaret siciline kaydı gerekir. Adi şirketin kendisi iflasa tabi değildir, şirket borçlarından dolayı ortaklar ayrı ayrı iflasa tabidir (TTK md. 18 f. 1). 
+=== ppt/slides/slide26.xml
+ Şirketin Yönetimi
+Adi şirkette şirketi yönetmek her bir ortak için hem hak hem görevdir. Kural olarak her bir ortak şirket işlerinin görülmesi bakımından yöneticidir (BK md. 625, f. 1). Yönetim görevi ortaklık sözleşmesi veya ortaklar arasında alınacak bir kararla ortaklardan bir ya da birkaçına veya dışarıdan birisine verilebilir. 
+Yöneticiler olağan işleri tek başına yapabilirler. Olağan işler şirketin mutad (günlük, rutin) işleridir. Örneğin; hammadde alımı, defter tutmak, işçi tutmak gibi. Olağanüstü işlerinin görülmesinde ise yönetici olsun ya da olmasın tüm ortakların katılımı gerekir. Gecikmesinde sakınca olan hallerde yönetici ortaklardan her biri yetkilidir (BK md. 625, f. 3).
+=== ppt/slides/slide27.xml
+ Şirketin Yönetimi
+ Ortaklık sözleşmesiyle ortaklardan birine verilen yönetim yetkisi, haklı bir sebep olmaksızın, diğer ortaklarca kaldırılamaz ve sınırlanamaz. 
+Adi şirkette yönetici ortağın diğer yönetici ortağın yaptığı işleme itiraz hakkı vardır. Yönetici olmayan ortağın itiraz hakkı bulunmaz. İtiraz hakkının kullanılmasıyla birlikte itiraz eden diğer yönetici ortak ya da ortakların yapacağı işlemleri engelleyebilir (TTK md. 625, f. 2). 
+=== ppt/slides/slide28.xml
+ Şirketin Yönetimi
+İtiraza rağmen işlemi gerçekleştiren yönetici ortak iç ilişkide diğer ortaklara karşı sorumlu hale gelir. İşlemin tarafı olan üçüncü kişi iyiniyetliyse yapılan işlem geçerli olur. 
+=== ppt/slides/slide29.xml
+ Şirketin Yönetimi
+Ortaklık ile ilgili kararların nasıl alınacağı, yani toplantı ve karar yeter sayıları şirket sözleşmesinde belirlenir. Eğer sözleşmede bu konuda herhangi bir hüküm yoksa alınacak tüm kararların oybirliği ile olması icap eder (TBK md. 624, f. 1). 
+=== ppt/slides/slide30.xml
+Kar Hakkı ve Zarara Katılma Borcu
+Adi şirkette tüm ortaklar kar ve zarara katılırlar (TBK md. 622). Karın sadece belli ortaklar arasında dağıtılacağı ya da yalnızca belli ortakların zarara katlanacağına dair ortaklar arası kararlar geçersizdir. 
+İç ilişkide geçerli olmak üzere, emeğini ortaya koyan ortağın zarardan muaf tutulması mümkündür. “Bir ortağın zarara katılmaksızın yalnız kazanca katılacağına ilişkin anlaşma, ancak katılma payı olarak yalnızca emeğini koymuş olan ortak için geçerlidir” (BK md. 623, f. 3). 
+Bunun için ortakların bu konuda anlaşmış olmaları gerekir. Emeğini sermaye olarak koymuş ortağın zarardan muafiyetine dair iç ilişkideki anlaşma dış ilişkide şirket alacaklılarını bağlamaz. 
+=== ppt/slides/slide31.xml
+Kar Hakkı ve Zarara Katılma Borcu
+Kar ve zararın nasıl dağıtılacağına dair sözleşmede bir açıklık yoksa yahut hiçbir hüküm yer almıyorsa; her bir ortak, koydukları sermaye miktarı veya oranına bakılmaksızın eşit miktarda kar ve zarara katılır. 
+Şirket sözleşmesinde yalnızca karın veya yalnızca zararın nasıl ve ne miktarda dağıtılacağına dair bir hüküm varsa bu oran her ikisi için de geçerli olur. “Sözleşmede ortakların kazanç veya zarara katılım paylarından biri belirlenmişse bu belirleme, diğerindeki payı da ifade eder”.
+=== ppt/slides/slide32.xml
+Denetleme Hakkı
+TBK md. 631, f. 1’e göre her bir ortağın (yönetici olsun veya olmasın) şirketi denetleme hakkı vardır. Bu hak kısıtlanamaz ve buna aykırı anlaşmalar da geçerli değildir (TBK md. 631, f. 2). 
+=== ppt/slides/slide33.xml
+Ortaklar Arasındaki Değişiklikler
+Adi şirkette ortaklar arası değişikliklerin tümü oy birliği ile karar alınmasına bağlanmıştır, (TBK md. 632, f. 1). Ortağın ortaklıktan ayrılması da aynı şekilde oy birliğini gerektirir. 
+Ortağın payını devretmesi için ortak veya üçüncü kişi ile sözleşme yapması halinde, bu sözleşmeye kalan ortakların da onay vermesi gerekir (TBK md. 632, f. 2). Aksi halde devir diğer ortaklar hakkında geçerli olmaz. Bu durumda devralan, şirkete karşı ortaklık sıfatını kazanamaz. Devir sadece devreden ve devralan arasında geçerli olur. 
+=== ppt/slides/slide34.xml
+ Ortakların Sorumluluğu
+Adi şirket tüzel kişiliğe sahip değildir. Bu nedenle adi şirkette ortaklar şirket borçlarından birinci derecede, şahsen, müteselsilen ve tüm malvarlıkları ile ve sınırsız sorumlu olurlar (TBK md. 638, f. 3; md. 645). Ortakların hiç birinin sorumluluğu alacaklılara karşı ortadan kaldırılamaz veya sınırlandırılamaz. Örneğin emeğini şirkete sermaye olarak koyan ortağın şirket borçlarından sorumluluğundan muafiyetine dair iç ilişkide yapılan anlaşma, dış ilişkide şirket alacaklılarını bağlamaz. 
+Haksız fiillerden kaynaklanan borçlarda adi şirket ortaklarının müteselsil sorumluluğu yoktur. Her bir ortak kendi yapmış olduğu haksız fiilden kural olarak tek başına sorumlu olur. 
+=== ppt/slides/slide35.xml
+Ticaret Şirketi Genel Hükümler
+ 
+=== ppt/slides/slide36.xml
+Ticaret Şirketi Kavramı
+TTK’nun ikinci kitabında düzenlenen şirket tiplerine ticaret şirketleri denir. TTK.m. 124, f. 1’e göre ticaret şirketleri kollektif, komandit, anonim, limited ve kooperatif şirketidir. 
+Ticaret şirketlerinden kollektif ve (adi) komandit şirket şahıs şirketi; anonim, limited ve sermayesi paylara bölünmüş komandit (paylı komandit) şirket sermaye şirketi olarak nitelendirilirler (TTK md. 124, f. 2).
+=== ppt/slides/slide37.xml
+ Ticaret Şirketlerine Uygulanacak Mevzuat Hükümleri
+TTK md. 126 hükmü göz önüne alındığında ticaret şirketlerine uygulanacak hükümler şöylece sıralanır:
+Emredici (buyurucu) kanun hükümleri
+Şirket sözleşmesi hükümleri
+Her bir ticaret şirketi tipine ilişkin kanundaki özel hükümler
+Türk Medeni Kanunu’nun tüzel kişilere ilişkin hükümleri
+Türk Borçlar Kanunu’ndaki adi şirketlere ilişkin hükümler
+Türk Ticaret Kanunu’nun diğer hükümleri
+Ticari örf ve adet hukuku kuralları
+Türk Medeni Kanunu’nun genel hükümleri 
+=== ppt/slides/slide38.xml
+ Tüzel Kişilik 
+Ticaret şirketleri tüzel kişiliğe sahiptir (TTK md. 125, f. 1). Ticaret şirketlerinin tüzel kişilik kazanması, üç aşamada gerçekleşir. İlk olarak, ortaklar yazılı olarak şirket sözleşmesini yaparlar. Daha sonra sözleşme noterde onaylanır. En son ise ticaret siciline tescil ve TTSG’de ilan edilir. 
+Kanunda sadece anonim ve limited şirketler bakımından, kurucuların sözleşmeyi imzalamaları ile tüzel kişiliğin kazanılması arasında ön ortaklık aşaması öngörülmüştür. Ön ortaklık iç ilişkide ilgili ortaklık hükümlerine tabidir. Dış ilişkide ise adi ortaklık hükümleri geçerlidir.
+=== ppt/slides/slide39.xml
+ Ehliyet 
+Ticaret şirketleri tüzel kişiliğe sahip olmasının sonucu olarak hak ve fiil ehliyetine sahiptir (TTK md. 125). Hak ehliyeti, haklara sahip olma ehliyetidir. Hak ehliyeti, şirketin tescili ile kazanılır.
+Fiil ehliyeti ise, TMK’nın 49. maddesi gereğince, kanuna ve kuruluş belgelerine göre gerekli organlara sahip olmakla kazanılır. Bu organlar, hukuki işlemleri ve diğer bütün fiilleriyle tüzel kişiyi borç altına sokarlar.
+=== ppt/slides/slide40.xml
+ Ticaret Şirketlerinde Sermaye  Türleri
+Nakdi
+Ayni
+Emek 
+=== ppt/slides/slide41.xml
+Nakdi Sermaye
+ para (TL veya döviz) 
+ alacaklar (senetli veya senetsiz) 
+Kıymetli Evrak (çek, bono, tahvil vs.)
+=== ppt/slides/slide42.xml
+ Ayni Sermaye
+Taşınırlar
+Taşınmazlar
+Fikri mülkiyet hakları (marka, patent, tasarım, vs.) 
+Taşınır ve taşınmazların faydalanma ve kullanma hakları (intifa vs.) 
+Sermaye payları
+Haklı olarak kullanılan devredilebilir elektronik ortamlar, alanlar, adlar ve işaretler gibi değerler
+Maden ruhsatnameleri ve bunun gibi ekonomik değeri olan diğer haklar
+Devrolunabilen ve nakden değerlendirilebilen her türlü değer 
+=== ppt/slides/slide43.xml
+ Emek Sermayesi
+Kişisel çalışma
+Ticari itibar
+Teknik bilgi
+Müşteri çevresi
+İş tecrübesi
+=== ppt/slides/slide44.xml
+ Alacağın Sermaye Olarak Getirilmesinde Sorumluluk 
+Sermaye olarak şirkete alacaklarını devretmiş olan bir ortak, alacaklar şirketçe tahsil edilmedikçe sermaye koyma borcundan kurtulmuş olmaz. Alacak, vadesi gelmemiş ise aksi kararlaştırılmış olmadıkça vade gününden itibaren; muaccel ise şirket sözleşmesi veya esas sözleşme tarihinden itibaren bir ay içinde şirketçe tahsil edilmelidir. Her ne sebeple olursa olsun, bu süre içinde tahsil edilemediği takdirde, gecikmeden dolayı şirketin tazminat hakkına halel gelmemek şartıyla, ortak, sürenin bitiminden itibaren geçecek günlerin temerrüt faizini de ödemek zorundadır.
+Anonim ve limited şirketlerde vadesi gelmemiş alacağın sermaye olarak getirilmesi mümkün değildir (TTK md. 342; TTK md. 581). 

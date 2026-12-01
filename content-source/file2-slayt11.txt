@@ -1,0 +1,148 @@
+﻿=== ppt/slides/slide1.xml
+TİCARET HUKUKU BİLGİSİ 
+ Ticaret Şirketi Genel Hükümler
+=== ppt/slides/slide2.xml
+Ticaret Şirketi Kavramı
+TTK’nun ikinci kitabında düzenlenen şirket tiplerine ticaret şirketleri denir. TTK.m. 124, f. 1’e göre ticaret şirketleri kollektif, komandit, anonim, limited ve kooperatif şirketidir. 
+Ticaret şirketlerinden kollektif ve (adi) komandit şirket şahıs şirketi; anonim, limited ve sermayesi paylara bölünmüş komandit (paylı komandit) şirket sermaye şirketi olarak nitelendirilirler (TTK md. 124, f. 2).
+=== ppt/slides/slide3.xml
+ Ticaret Şirketlerine Uygulanacak Mevzuat Hükümleri
+TTK md. 126 hükmü göz önüne alındığında ticaret şirketlerine uygulanacak hükümler şöylece sıralanır:
+Emredici (buyurucu) kanun hükümleri
+Şirket sözleşmesi hükümleri
+Her bir ticaret şirketi tipine ilişkin kanundaki özel hükümler
+Türk Medeni Kanunu’nun tüzel kişilere ilişkin hükümleri
+Türk Borçlar Kanunu’ndaki adi şirketlere ilişkin hükümler
+Türk Ticaret Kanunu’nun diğer hükümleri
+Ticari örf ve adet hukuku kuralları
+Türk Medeni Kanunu’nun genel hükümleri 
+=== ppt/slides/slide4.xml
+ Tüzel Kişilik 
+Ticaret şirketleri tüzel kişiliğe sahiptir (TTK md. 125, f. 1). Ticaret şirketlerinin tüzel kişilik kazanması, üç aşamada gerçekleşir. İlk olarak, ortaklar yazılı olarak şirket sözleşmesini yaparlar. Daha sonra sözleşme noterde onaylanır. En son ise ticaret siciline tescil ve TTSG’de ilan edilir. 
+Kanunda sadece anonim ve limited şirketler bakımından, kurucuların sözleşmeyi imzalamaları ile tüzel kişiliğin kazanılması arasında ön ortaklık aşaması öngörülmüştür. Ön ortaklık iç ilişkide ilgili ortaklık hükümlerine tabidir. Dış ilişkide ise adi ortaklık hükümleri geçerlidir.
+=== ppt/slides/slide5.xml
+ Ehliyet 
+Ticaret şirketleri tüzel kişiliğe sahip olmasının sonucu olarak hak ve fiil ehliyetine sahiptir (TTK md. 125). Hak ehliyeti, haklara sahip olma ehliyetidir. Hak ehliyeti, şirketin tescili ile kazanılır.
+Fiil ehliyeti ise, TMK’nın 49. maddesi gereğince, kanuna ve kuruluş belgelerine göre gerekli organlara sahip olmakla kazanılır. Bu organlar, hukuki işlemleri ve diğer bütün fiilleriyle tüzel kişiyi borç altına sokarlar.
+=== ppt/slides/slide6.xml
+ Ticaret Şirketlerinde Sermaye  Türleri
+Nakdi
+Ayni
+Emek 
+=== ppt/slides/slide7.xml
+Nakdi Sermaye
+ para (TL veya döviz) 
+ alacaklar (senetli veya senetsiz) 
+Kıymetli Evrak (çek, bono, tahvil vs.)
+=== ppt/slides/slide8.xml
+ Ayni Sermaye
+Taşınırlar
+Taşınmazlar
+Fikri mülkiyet hakları (marka, patent, tasarım, vs.) 
+Taşınır ve taşınmazların faydalanma ve kullanma hakları (intifa vs.) 
+Sermaye payları
+Haklı olarak kullanılan devredilebilir elektronik ortamlar, alanlar, adlar ve işaretler gibi değerler
+Maden ruhsatnameleri ve bunun gibi ekonomik değeri olan diğer haklar
+Devrolunabilen ve nakden değerlendirilebilen her türlü değer 
+=== ppt/slides/slide9.xml
+ Emek Sermayesi
+Kişisel çalışma
+Ticari itibar
+Teknik bilgi
+Müşteri çevresi
+İş tecrübesi
+=== ppt/slides/slide10.xml
+ Sermaye Koyma Borcu
+Şirket sözleşmesinde veya esas sözleşmede aksi kararlaştırılmamışsa, sermaye olarak konan ayınların mülkiyeti şirkete ait ve haklar şirkete devredilmiş olur. 
+Şirket, her ortağın sermaye koyma borcunu yerine getirmesini isteyebileceği ve dava edebileceği gibi, yerine getirmede gecikme sebebiyle uğradığı zararın tazminini de isteyebilir. Tazminat istemi için ihtar şarttır. Şahıs şirketlerinde bu davayı ortaklar da açabilir. 
+=== ppt/slides/slide11.xml
+ Alacağın Sermaye Olarak Getirilmesinde Sorumluluk 
+Sermaye olarak şirkete alacaklarını devretmiş olan bir ortak, alacaklar şirketçe tahsil edilmedikçe sermaye koyma borcundan kurtulmuş olmaz. Alacak, vadesi gelmemiş ise aksi kararlaştırılmış olmadıkça vade gününden itibaren; muaccel ise şirket sözleşmesi veya esas sözleşme tarihinden itibaren bir ay içinde şirketçe tahsil edilmelidir. Her ne sebeple olursa olsun, bu süre içinde tahsil edilemediği takdirde, gecikmeden dolayı şirketin tazminat hakkına halel gelmemek şartıyla, ortak, sürenin bitiminden itibaren geçecek günlerin temerrüt faizini de ödemek zorundadır.
+Anonim ve limited şirketlerde vadesi gelmemiş alacağın sermaye olarak getirilmesi mümkün değildir (TTK md. 342; TTK md. 581). 
+=== ppt/slides/slide12.xml
+ Ticaret Şirketlerinde Birleşme
+TTK md. 136 vd. hükümlerine göre birleşme, sahip oldukları malvarlıkları tasfiye edilmeksizin birden fazla ticaret şirketinin içlerinden birinde veya yeni kurulan bir şirkette birleşmeleri ve birleşen şirketlerin ortaklarının belli bir değiştirme ölçüsüne göre yeni şirketten pay almalarıdır. 
+Birleşmede, dağılan (infisah eden) ticaret şirketleri tasfiye edilmezler ve malvarlıkları kendiliğinden ve bir bütün olarak külli halefiyet yoluyla devralan şirkete veya birleşme için yeni kurulmuş şirkete geçer. (Yani, birleşme, şirketler bakımından bir tasfiyesiz sona erme halidir).
+Devrolunan şirketin ortakları devrolunan şirketin sermayesi karşılık teşkil etmek üzere ve hesaplama sonunda belirlenen bir değiştirme ölçüsüne göre kendiliğinden devralan şirketin ortağı olurlar. Bir başka deyişle, devrolunan şirketteki ortaklıkları sona ermeden devralan şirkette sürer. 
+=== ppt/slides/slide13.xml
+Birleşme Türleri
+Birleşme iki türdür: Yeni kuruluş ve Katılma (İltihak) (TTK md. 136). 
+Yeni kuruluş yönteminde yeni bir şirket içinde birleşmek isteyen birden fazla ticaret şirketi kapatılır ve bu şirketlerin bütün malvarlıkları yeni kurulan bu şirkete (devralan şirkete) sermaye olarak konulur (TTK md. 136, f. 1 bent a). 
+Katılma (iltihak) yönteminde, devralan (birleşilen,) şirket varlığını sürdürür, devrolunan (katılan) şirketler ise, malvarlıkları tasfiye edilmeksizin, bir bütün halinde devralan şirkete dâhil olurlar. İşlemlerin tamamlanmasının arkasından devrolunan şirketlerin tüzel kişilikleri sona erer. 
+=== ppt/slides/slide14.xml
+ Birbirleriyle Birleşecek Şirketler
+TTK md. 137’de hangi şirketin diğeriyle birleşebileceği düzenlenmiştir. Her tür şirket birbiriyle birleşebilir. Ancak şahıs şirketleri bir sermaye şirketi ile birleşiyorlarsa, yeni şirketin sermaye şirketi olması zorunludur. Bir sermaye şirketi birleşerek dahi olsa, şahıs şirketine döndürülemez. 
+=== ppt/slides/slide15.xml
+Birleşme İşlemleri
+Önce yazılı bir birleşme sözleşmesi yapılır. Sözleşme, birleşmeye katılan şirketlerin, yönetim organları tarafından imzalanır ve genel kurullarınca onaylanır (TTK md. 145, f. 1). Birleşme sözleşmesinin en az içeriği kanunda belirlenmiştir (TTK md. 146). 
+Birleşme öncesinde birleşen şirketlerin bilançoları çıkartılır. Ortaklara verilecek paylar bu bilançoya göre belirlenir. Birleşme sözleşmesinin imzalandığı tarih ile bilanço günü arasında altı aydan fazla zaman geçmişse veya son bilançonun çıkarılmasından sonra, birleşmeye katılan şirketlerin malvarlıklarında önemli değişiklikler meydana gelmişse, birleşmeye katılan şirketler bir ara bilanço çıkarmak mecburiyeti altındadırlar (TTK md. 144 f. 1). 
+Birleşmeye katılan şirketlerin yönetim organları, ayrı ayrı veya birlikte, birleşme hakkında bir rapor hazırlarlar (TTK md. 147, f. 1). 
+=== ppt/slides/slide16.xml
+Birleşme İşlemleri
+Birleşme işlemleri ortaklara bildirilir ve internet sitelerinde yayınlanır. Ortaklar böylece kendilerine yeni ortaklıktan verilecek paylar ve birleşmeye katılmak istemiyorlarsa çıkma akçesi alma konusunda bilgi sahibi olurlar. 
+Yönetim organı, genel kurula birleşme sözleşmesini sunar. Birleşme sözleşmesi genel kurulda onaylanmalıdır. Her şirket için ayrı sayılar öngörülmüştür. Sermaye şirketlerinde dörtte üçlük bir oran belirlenmiştir. Birleşmede yüzde doksan oya sahip olan çoğunluk yüzde onluk azınlığın çıkartılmasını sağlayabilir. 
+ Şahıs şirketlerinde oy birliği esastır. 
+Birleşmeye katılan şirketler tarafından birleşme kararı alınır alınmaz, yönetim organları, birleşmenin tescili için ticaret siciline başvurur (TTK md. 152, f. 1) ve birleşme ticaret siciline tescil ile geçerlilik kazanır (md. 153, f. 1). Birleşme kararı, TTSG’de ilan olunur (md. 154, f. 1). 
+=== ppt/slides/slide17.xml
+Birleşmenin Sonuçları
+Birleşmenin ticaret siciline tescili ile devrolunan şirketin bütün aktif ve pasifi kendiliğinden devralan şirkete geçer (md. 153, f. 1). Devrolunan şirket, birleşmenin ticaret siciline tescili ile infisah eder (md. 152, f. 3). Devrolunan şirketin ortakları devralan şirketin ortağı olur. 
+Birleşmeye katılan şirketlerin alacaklıları birleşmenin hukuksal olarak geçerlilik kazanmasından itibaren üç ay içinde talepte bulunurlarsa devralan şirket bunların alacaklarını teminat altına alır (TTK md. 157, f. 1). 
+Devrolunan şirketin borçlarından birleşmeden önce sorumlu olan ortakların sorumlulukları birleşmeden sonra da devam eder. Yalnız, bu borçlar birleşme kararının ilanından önce doğmuş olmalı veya borçları doğuran sebepler bu tarihten önce oluşmuş bulunmalıdır (TTK md. 158, f. 1). 
+=== ppt/slides/slide18.xml
+Birleşmenin Sonuçları
+Devrolunan şirketin borçlarından doğan, ortakların kişisel sorumluluğuna ilişkin istemler, birleşme kararının ilanı tarihinden itibaren üç yıl geçince zamanaşımına uğrar. Alacak ilan tarihinden sonra muaccel olursa, zamanaşımı süresi muacceliyet tarihinden başlar. 
+Birleşmede işçilerle yapılan hizmet sözleşmeleri, işçi itiraz etmediği takdirde, devir gününe kadar bu sözleşmeden doğan bütün hak ve borçlarla devralana geçer. İşçi itiraz ederse, hizmet sözleşmesi kanuni işten çıkarma süresinin sonunda sona erer; devralan ve işçi o tarihe kadar sözleşmeyi yerine getirmekle yükümlüdür. 
+=== ppt/slides/slide19.xml
+ Bölünme Kavramı ve Bölünebilecek Şirketler
+Sermaye şirketleri ve kooperatifler, sermaye şirketlerine ve kooperatiflere bölünebilirler. Kanuna göre şahıs şirketlerinin bölünmeleri mümkün olmadığı gibi, bir sermaye şirketinin bölünerek şahıs şirketi halini alması da mümkün değildir. Bir ticaret şirketi tam veya kısmı olarak bölünebilir (TTK md. 159). 
+Tam bölünmede, şirketin tüm malvarlığı bölümlere ayrılır de diğer şirketlere devrolunur. Bölünen şirketin ortakları, devralan şirketlerin paylarını ve haklarını iktisap ederler. Tam bölünüp devrolunan şirket sona erer ve unvanı ticaret sicilinden silinir (md. 159, f. 2). 
+=== ppt/slides/slide20.xml
+ Kavram ve Bölünebilecek Şirketler
+Kısmi bölünmede, bir şirketin malvarlığının bir veya birden fazla bölümü diğer şirketlere devrolunur. Bölünen şirketin ortakları, devralan şirketlerin paylarını ve haklarını iktisap ederler veya bölünen şirket, devredilen malvarlığı bölümlerinin karşılığında devralan şirketlerdeki payları ve hakları elde ederek yavru şirketini oluşturur (md. 159, f. 3). 
+=== ppt/slides/slide21.xml
+ Bölünme İşlemleri
+Bir şirket, bölünme yoluyla, malvarlığının bölümlerini var olan şirketlere devredecekse, bölünmeye katılan şirketlerin yönetim organları tarafından bir bölünme sözleşmesi yapılır. Bir şirket, bölünme yoluyla, malvarlığının bölümlerini yeni kurulacak şirketlere devredecekse, yönetim organı bir bölünme planı düzenler. Hem bölünme sözleşmesinin hem de bölünme planının yazılı şekilde yapılması ve bunların genel kurul tarafından onaylanması gerekir (md. 166). 
+Yeni kuruluşun varlığı hâlinde, bölünme planına yeni şirketin sözleşmesi de eklenir (md. 169, f. 3). 
+=== ppt/slides/slide22.xml
+ Bölünme İşlemleri
+Tam bölünmeye katılan şirketler, bölünme sözleşmesi veya bölünme planına göre herhangi bir şirkete tahsis edilmeyen borçlardan müteselsilen sorumludurlar (md. 168, f. 3). 
+=== ppt/slides/slide23.xml
+ Bölünme İşlemleri
+Alacaklıların alacağının teminatının sağlanmasından sonra, bölünmeye katılan şirketlerin yönetim organları, bölünme sözleşmesini veya bölünme planını genel kurula sunarlar (md. 173. 1). Bölünme genel kurullarında onaylanır. Çoğunluk, birleşme kararının alınması ile aynıdır. 
+Bölünme onaylanınca, yönetim organı bölünmenin tescilini ister (md. 179, f. 1) ve bölünme ticaret siciline tescille geçerlilik kazanır (md. 179, f. 4). 
+=== ppt/slides/slide24.xml
+ Tür Değiştirme
+TTK md. 180 vd. hükümlerine göre, bir ticaret şirketinin tasfiye edilmeksizin ekonomik varlığını ve devamlılığını koruyarak diğer bir türe dönüşmesine ticaret şirketlerinde tür değiştirme denir. Yeni türe dönüşen şirket eski (önceki) şirket tüzel kişiliğinin bir devamıdır. 
+Eski şirket, tüzel kişiliğini kaybetmeden sadece şekil değiştirerek yeni türe dönüşür. Bu çeşit tür değiştirmede tek tüzel kişi vardır. Tüzel kişi tek olduğundan malvarlığının devri söz konusu olmaz. Eski türün malvarlığı tür değişikliği ile kendiliğinden yeni tür malvarlığı haline gelir. 
+=== ppt/slides/slide25.xml
+ Birbirlerine Tür Değiştirecek Şirketler
+Şahıs şirketlerinin sermaye şirketine dönüşmesine izin verilmekle birlikte, sermaye şirketlerinin şahıs şirketine dönüşmesine izin verilmemektedir. Sermaye ve şahıs şirketleri kendi içlerinde tür değiştirebilir. 
+Bir kollektif şirket, bir komandit şirkete;
+	- Kollektif şirkete bir komanditerin girmesi ya da
+	- Bir ortağın komanditer olması, hâlinde dönüşebilir (TTK md. 182, f. 1). 
+Bir komandit şirket ise kollektif şirkete;
+	- Tüm komanditerlerin şirketten çıkması, veya
+	- Tüm komanditerlerin komandite olması suretiyle dönüşebilir (md. 182, f. 2). 
+=== ppt/slides/slide26.xml
+Tür Değiştirme İşlemleri
+Yönetim organı bir tür değiştirme planı düzenler. Planın yazılı biçimde yapılması ve genel kurulun onayına sunulması gerekir. Tür değiştirme planı;
+Şirketin tür değiştirmeden önceki ve sonraki ticaret unvanını, merkezini ve yeni türe ilişkin ibareyi,
+Yeni türün şirket sözleşmesini,
+Ortakların tür değiştirmeden sonra sahip olacakları payların sayısını, cinsini ve tutarını veya tür değiştirmeden sonra ortakların paylarına ilişkin açıklamaları, içerir (md. 185). 
+Yönetim organı tür değiştirme hakkında yazılı bir rapor hazırlar (md. 186, f. 1). 
+Yönetim organı tür değiştirme planını genel kurula sunar. Her şirket bakımından ayrı nisaplar oluşturulmuştur. Sermaye şirketlerinde dörtte üç, şahıs şirketlerinde oy birliği genel kuraldır. 
+Yönetim organı tür değiştirmeyi ve yeni şirketin sözleşmesini tescil ettirir. Tür değiştirme tescil ile hukuki geçerlilik kazanır. (md. 189, f. 2). 
+=== ppt/slides/slide27.xml
+ Birleşme, Bölünme ve Tür Değiştirmede Ortak Hükümler
+Ortakların Korunması
+Kararların İptali
+Sorumluluk
+=== ppt/slides/slide28.xml
+ Denkleştirme Akçesi
+ Her ortak, birleşme, bölünme veya tür değiştirme kararının TTSG’de ilanından itibaren iki ay içinde, söz konusu işlemlere katılan şirketlerden birinin merkezinin bulunduğu yerdeki asliye ticaret mahkemesinden, uygun bir denkleştirme akçesinin belirlenmesini isteyebilir. 
+=== ppt/slides/slide29.xml
+ Birleşme, Bölünme ve Tür Değiştirme Kararlarının İptali
+Birleşme, bölünme ve tür değiştirme kararına olumlu oy vermemiş ve bunu tutanağa geçirmiş bulunan şirketlerin (birleşmeye, bölünmeye veya tür değiştirmeye katılan şirketler) ortakları; bu kararın TTSG’de ilanından itibaren iki ay içinde iptal davası açabilirler. İlanın gerekmediği hâllerde süre tescil tarihinden başlar (TTK md. 192, f. 1). 
+=== ppt/slides/slide30.xml
+Birleşme, Bölünme ve Tür Değiştirmede Sorumluluk
+Birleşme, bölünme veya tür değiştirme işlemlerine herhangi bir şekilde katılmış bulunan bütün kişiler, şirketlere, ortaklara ve alacaklılara karşı kusurları ile verdikleri zararlardan sorumludurlar (md. 193, f. 1). 

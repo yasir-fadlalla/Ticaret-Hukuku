@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply bg-ink-50 text-ink-900 antialiased;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-ar;
+  }
+  [lang='tr'],
+  .tr {
+    @apply font-tr;
+  }
+  ::selection {
+    @apply bg-accent-200 text-ink-900;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl border border-ink-100 bg-white shadow-card;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-400 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply btn bg-ink-800 text-white hover:bg-ink-900;
+  }
+  .btn-accent {
+    @apply btn bg-accent-500 text-white hover:bg-accent-600;
+  }
+  .btn-ghost {
+    @apply btn border border-ink-200 bg-white text-ink-700 hover:bg-ink-50;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-semibold ring-1 ring-inset;
+  }
+  .term {
+    @apply rounded bg-accent-50 px-1 font-semibold text-accent-800;
+  }
+  .article-badge {
+    @apply mx-0.5 inline-flex items-center rounded-md bg-ink-800 px-1.5 py-0.5 font-tr text-[0.78em] font-semibold text-white;
+    direction: ltr;
+    unicode-bidi: isolate;
+  }
+  .prose-ar p {
+    @apply leading-[2.05] text-[1.02rem] text-ink-800;
+  }
+}
+
+.flip-card {
+  perspective: 1400px;
+}
+.flip-inner {
+  transition: transform 0.6s cubic-bezier(0.4, 0.2, 0.2, 1);
+  transform-style: preserve-3d;
+}
+.flip-card.flipped .flip-inner {
+  transform: rotateY(180deg);
+}
+.flip-face {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.flip-back {
+  transform: rotateY(180deg);
+}
+
+@media print {
+  aside,
+  header {
+    display: none !important;
+  }
+}
