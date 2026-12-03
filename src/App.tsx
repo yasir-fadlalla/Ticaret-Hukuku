@@ -31,7 +31,7 @@ export default function App() {
     if (route[0] === 'file') {
       const f = getFile(route[1]);
       const st = STAGES.find((s) => s.key === route[2]);
-      if (f && st) actions.setLast(`/file/${f.id}/${st.key}`, `${f.id === 'file1' ? 'الملف الأول' : 'الملف الثاني'} · ${st.ar}`);
+      if (f && st) actions.setLast(`/file/${f.id}/${st.key}`, `${f.labelAr} · ${st.ar}`);
     } else if (route[0] && LABELS[route[0]]) {
       actions.setLast(`/${route[0]}`, LABELS[route[0]]);
     }

@@ -476,7 +476,7 @@ function SingleFullFilePlayer({
                   : `القسم الحالي: ${activeTopic.titleAr}`
                 : isTr
                   ? file.titleTr
-                  : `شرح متواصل لجميع أقسام ${file.id === 'file1' ? 'الملف الأول' : 'الملف الثاني'}`}
+                  : `شرح متواصل لجميع أقسام ${file.labelAr}`}
             </div>
           </div>
         </div>

@@ -1,15 +1,26 @@
 // ─────────────────────────────────────────────────────────────
 // Ticaret Hukuku – Interactive Study Platform · Content Types
+// Covers all 9 course files (Slayt 10 through Slayt 18)
 // Text markup convention (rendered by <RichText/>):
-//   **Terim**  → highlighted legal term (bold + accent colour)
-//   [[TTK md. 124]] → law-article badge
+//   **Terim**        → highlighted legal term (bold + accent colour)
+//   [[TTK md. 124]]  → law-article badge
 // ─────────────────────────────────────────────────────────────
 
-export type FileId = 'file1' | 'file2';
+export type FileId =
+  | 'file1'
+  | 'file2'
+  | 'file3'
+  | 'file4'
+  | 'file5'
+  | 'file6'
+  | 'file7'
+  | 'file8'
+  | 'file9';
+
 export type Difficulty = 'kolay' | 'orta' | 'zor';
 
 export interface Topic {
-  id: string; // e.g. "f1-t3"
+  id: string; // e.g. "f3-t1"
   titleTr: string;
   titleAr: string;
 }
@@ -21,7 +32,7 @@ export interface ArabicSection {
   paragraphs: string[];
   /** Practical examples in Arabic (illustrative scenarios) */
   examples?: string[];
-  /** Law articles cited in the slides for this topic, e.g. "TTK md. 124, f. 2" */
+  /** Law articles cited in the slides for this topic, e.g. "TTK md. 211" */
   articles?: string[];
   /** Optional external clarification NOT in the slides – shown in a separate box */
   externalNote?: string;
@@ -29,11 +40,11 @@ export interface ArabicSection {
 
 /** Stage 2 – bilingual Türkçe + العربية */
 export interface BilingualItem {
-  termTr: string; // Turkish legal term
-  termAr: string; // Arabic equivalent
-  tr: string; // Turkish sentence (faithful to the slides)
-  ar: string; // Arabic meaning
-  legal?: string; // Arabic: the legal intent / why it matters in exam
+  termTr: string;
+  termAr: string;
+  tr: string;
+  ar: string;
+  legal?: string;
 }
 
 export interface BilingualSection {
@@ -43,46 +54,46 @@ export interface BilingualSection {
 
 /** Stage 3 – exam notes */
 export interface NoteItem {
-  tr: string; // Turkish (short)
-  ar: string; // Arabic (short)
+  tr: string;
+  ar: string;
 }
 
 export interface ArticleNote {
-  madde: string; // e.g. "TTK md. 124, f. 1"
-  tr: string; // what it regulates (Turkish)
-  ar: string; // Arabic
+  madde: string;
+  tr: string;
+  ar: string;
 }
 
 export interface TopicSummary {
   topicId: string;
-  points: string[]; // "5 Dakikada Tekrar" bullet points (Arabic with Turkish terms)
+  points: string[];
 }
 
 export interface ExamNotes {
-  tanimlar: NoteItem[]; // Önemli Tanımlar
-  kavramlar: NoteItem[]; // Temel Kavramlar
-  sartlar: NoteItem[]; // Hukuki Şartlar
-  sonuclar: NoteItem[]; // Hukuki Sonuçlar
-  istisnalar: NoteItem[]; // İstisnalar
-  maddeler: ArticleNote[]; // Kanun Maddeleri
-  karsilastirmalar: NoteItem[]; // Karşılaştırmalar
-  ezber: NoteItem[]; // Ezberlenmesi Gerekenler
-  summaries: TopicSummary[]; // 5 Dakikada Tekrar – per topic
+  tanimlar: NoteItem[];
+  kavramlar: NoteItem[];
+  sartlar: NoteItem[];
+  sonuclar: NoteItem[];
+  istisnalar: NoteItem[];
+  maddeler: ArticleNote[];
+  karsilastirmalar: NoteItem[];
+  ezber: NoteItem[];
+  summaries: TopicSummary[];
 }
 
 /** Stage 4 – question bank */
 export interface Question {
-  id: string; // e.g. "f1-q01"
+  id: string;
   topicId: string;
   difficulty: Difficulty;
-  question: string; // Turkish
-  options: [string, string, string, string, string]; // A–E, Turkish
-  answer: 0 | 1 | 2 | 3 | 4; // index of correct option
-  explanation: string; // Arabic
+  question: string;
+  options: [string, string, string, string, string];
+  answer: 0 | 1 | 2 | 3 | 4;
+  explanation: string;
 }
 
 export interface Flashcard {
-  id: string; // e.g. "f1-c01"
+  id: string;
   topicId: string;
   termTr: string;
   defTr: string;
@@ -91,7 +102,9 @@ export interface Flashcard {
 
 export interface FileData {
   id: FileId;
-  shortTitle: string;
+  slaytNo: number; // 10 .. 18
+  shortTitle: string; // e.g. "Slayt 12"
+  labelAr: string; // e.g. "الملف 3 (سلايد 12)"
   titleTr: string;
   titleAr: string;
   sourceName: string;
@@ -106,7 +119,7 @@ export interface FileData {
 export interface ComparisonRow {
   termTr: string;
   termAr: string;
-  tanim: string; // Arabic (Turkish terms inline)
+  tanim: string;
   sartlar: string;
   farklar: string;
   sonuclar: string;
@@ -116,6 +129,6 @@ export interface ComparisonTable {
   id: string;
   titleTr: string;
   titleAr: string;
-  source: string; // which file(s)
+  source: string;
   rows: ComparisonRow[];
 }

@@ -1,0 +1,99 @@
+﻿# SOURCE: Slayt 14 TİCARET HUKUKU BİLGİSİ  (Anonim Şirket Kuruluş ve Özellikler).pptx
+=== ppt/slides/slide1.xml
+TİCARET HUKUKU BİLGİSİ 
+Anonim Şirket 
+Özellikleri ve Kuruluşu
+=== ppt/slides/slide2.xml
+Tanım
+Anonim şirket, sermayesi belirli ve paylara bölünmüş olan, borçlarından dolayı yalnız malvarlığıyla sorumlu bulunan, pay sahiplerinin, sadece taahhüt etmiş oldukları sermaye payları ile ve şirkete karşı sorumlu oldukları şirkettir (TTK md. 329, 355). 
+=== ppt/slides/slide3.xml
+Sermaye Unsuruna İlişkin İlkeler
+Nakitle belirlenen sermayenin en az iki yüz elli bin Türk Lirası olması gerekmektedir. Kayıtlı sermaye sistemini benimsemiş olan halka açık olmayan anonim şirketlerin sermayesinin ise en az beş yüz bin TL olması aranmaktadır (TTK md. 332, f. 1). 
+Esas sermayenin, şirketin kuruluşu sırasında tamamen taahhüt edilmiş; yani, kurucular tarafından üstlenilmiş olması gerekir. Üstlenilen bu miktarın en az yüzde yirmi beşi tescilden önce, gerisi de şirketin tescilini izleyen yirmi dört ay içinde ödenmelidir. 
+=== ppt/slides/slide4.xml
+Sermaye Unsuruna İlişkin İlkeler
+Esas sermaye, itibari, yani nominal değerli paylara bölünmüştür. Paya, kanun gereği asgari bir değer konulmuştur. Bu değer bir kuruştur. Payın bu miktarın altında belirlenmesi mümkün değildir (TTK md. 476, f. 1). 
+=== ppt/slides/slide5.xml
+Şirket Alacaklılarına Karşı Sorumluluk
+Anonim şirket alacaklıları, anonim şirkete başvurabilirler. Bunlar karşısında anonim şirket tüm malvarlığıyla sorumludur. 
+Anonim şirkette ortaklar, şirket borçlarından dolayı, doğrudan sorumlu olmazlar. Ortaklar şirkete karşı, getirmeyi taahhüt ettikleri sermaye miktarıyla sınırlı olmak üzere sorumludurlar. Bir ortak, şirkete karşı asli borcu olan sermaye taahhüdünü ifa etmiş ise, sınırlı sorumluluğu da sona ermiş olur; ortağın rızası dışında, bunun yeni bir sermaye taahhüdü altına sokulması mümkün değildir (TTK md. 421). 
+Şirketten alacağını tahsil edemeyen bir şirket alacaklısı, sermaye borcunu yerine getirmemiş ortaklara başvuramaz. Sermaye koyma borcunun ifasını ancak şirketin yönetim kurulu (TTK md. 481, f. 1), şayet şirket iflas halinde ise iflas idaresi veya tasfiye halinde tasfiye memurları isteyebilir (TTK md. 542). 
+=== ppt/slides/slide6.xml
+ Halka Açık Olup Olmama Açısından Anonim Şirketler
+Anonim şirketler, kapalı şirket ve halka açık anonim şirketler olarak ikiye ayrılırlar. Kapalı şirketler, çoğunlukla aile şirketi görünümünde veya ortak sayısı az ve sermayesi düşük olan şirketlerdir. 
+Halka açık anonim şirket ise hisse senetleri halka arzedilmiş veya arzedilmiş sayılan anonim şirketlerdir. İki tip arasındaki fark, halka açık anonim şirketlere öncelikle SPK hükümlerinin, boşluk bulunan hallerde TTK hükümlerinin uygulanmasıdır. 
+=== ppt/slides/slide7.xml
+ Halka Açık Olup Olmama Açısından Açısından Anonim Şirketler
+Bir şirketin halka açık olması iki şekilde gerçekleşebilir:
+Bir şirket, kuruluşu veya sermaye artırımları sırasında paylarını halka arz edebilir. Kuruluş sırasında halka arz halka açık kuruluşla mümkün olur (TTK md. 346). 
+Paylarını halka arz etmemiş olsa bile, “pay sahibi sayısı 500’ü (eski düzenlemede bu sayı 250 idi) aşan şirketlerin” pay senetleri halka arz etmiş sayılır ve bu şirketler, halka açık anonim şirket hükümlerine tabi tutulurlar. 
+Halka açık şirketler kendi aralarında, pay senetleri borsada işlem görenler ve görmeyenler şeklinde ikiye ayrılır. Pay senetleri borsada işlem gören şirketler ayrıca borsa mevzuatına ve denetimine de tabidirler. 
+=== ppt/slides/slide8.xml
+Sabit Sermayeli ve Kayıtlı Sermayeli Olmaları Açısından Anonim Şirketler
+Özellikle esas sermayenin belirli ve sabit olma özelliği nedeniyle, sermaye artırımlarında esas sözleşme değişikliği gerektiren sermaye sistemine, "Esas veya Sabit Sermaye Sistemi" denilmektedir. Bu sistemde sermaye genel kurul tarafından arttırılır.
+Sermaye konusunda ikinci sistem kayıtlı sermaye sistemidir. Yeni Türk Ticaret Kanunu’na göre kayıtlı sermaye sistemi halka açık veya açık olmayan tüm anonim şirketlerde uygulanabilir (TTK md. 332, f. 1). 
+=== ppt/slides/slide9.xml
+Sabit Sermayeli ve Kayıtlı Sermayeli Olmaları Açısından Anonim Şirketler 
+Kayıtlı sermaye sistemindeki şirketlerin esas sözleşmelerinde, çıkarılmış sermaye ve bir de tavan sermaye gösterilir. Çıkarılmış sermaye miktarının tavan sermayeye kadar arttırılması konusunda yönetim kurulu karar alır; tavan sermaye miktarının arttırılması için, genel kurul karar almalıdır. 
+Kayıtlı sermaye sisteminde yer alan bir diğer kavram ise, başlangıç sermayesidir. Bunu başlangıç aşamasında çıkarılmış sermaye olarak tanımlamak mümkündür. 
+=== ppt/slides/slide10.xml
+ Çoğunluk İlkesine Göre Yönetim
+Anonim ortaklık çoğunluk ilkesine göre idare edilir. Bu ilke gereği genel kurulda oy çoğunluğuna sahip olanlar tarafından alınan kararlar, olumsuz oy verenleri ve toplantıya katılmayanları da bağlayıcı sonuçlar doğurur (TTK md. 423). 
+ Ortaklık Haklarından Pay Oranında Yararlanma
+Ortaklar ortaklık sıfatından doğan haklardan, şirkete getirdikleri değerle, diğer bir ifadeyle paylarıyla orantılı olarak yararlanırlar. Belirtilen orantılı yararlanma ilkesi, mali haklar olduğu kadar oy hakkı gibi idari haklar bakımından da geçerlidir. 
+=== ppt/slides/slide11.xml
+Devlet Kontrolü
+Anonim şirketin ülke ekonomisi içindeki önemli yeri, bu şirketin devlet tarafından denetim altında tutulmasını zorunlu kılmaktadır. Dış denetim türü olarak devlet denetimi, organlara temsilci atama (TTK md. 334), kuruluş izni alma (bazı şirketler için zorunlu), genel kurullarda hükümet komiseri bulunma zorunluluğu (TTK md. 422, f. 1), Bakanlık tarafından fesih davası açılabilmesi (TTK md. 530, f. 1) ve halka açık şirketlerde Sermaye Piyasası Kurulu’nun denetimi şeklinde ortaya çıkabilmektedir. 
+=== ppt/slides/slide12.xml
+ Kuruluş Türleri
+Eski TK sermayenin temin ediliş şekline göre ani ve tedrici kuruluş olmak üzere iki usul öngörmüştü. Ani kuruluş, ortakların sermayenin tamamını taahhüt etmesi ile olur. Tedrici kuruluşta, şirket sermayesinin bir bölümünün ortaklarca taahhüt edilmesi ve geri kalan kısmı için ise halka başvurulması söz konusudur. Yeni TTK’da yalnızca ani kuruluş usulü esas olarak kabul edilmiştir (md. 335 vd). 
+Ani kuruluş; nakdi ve nitelikli kuruluş olmak üzere iki şekilde olabilir. 
+Şirketin kuruluşunda ortaklarca taahhüt edilen sermayenin tamamı nakitten, yani paradan ibaretse buna nakdi kuruluş denir. 
+Şirket esas sözleşmesinde, 
+ayın sermaye getirilmesi (bunlara mahkeme tarafından atanan bilirkişi tarafından değer biçilir), 
+şirket hesabına bazı malların satın alınması, 
+kurucular veya yönetim kurulu üyelerine bazı yararlar, örneğin, ücret, tahsisat veya ödül verilmesi öngörülmüşse 
+nitelikli kuruluştan söz edilir. 
+=== ppt/slides/slide13.xml
+ Kurucuların Nitelikleri
+TTK md. 337’ye göre, pay taahhüt edip esas sözleşmeyi imzalayan gerçek ve tüzel kişiler kurucudur. Bir anonim şirketin kurulabilmesi için pay sahibi olan bir veya daha fazla kurucunun varlığı gerekir (md. 338, f. 1). 
+Böylece tek kişi ile anonim şirketin kurulmasına ve devamına izin verilmiştir. Ancak anonim şirket kuruluşta birden fazla kurucu pay sahibi ile kurulmuş ve daha sonra pay sahibi sayısı şirket hariç bire inerse bu durum iktisap tarihinden itibaren yedi gün içinde devralan tarafından yönetim kuruluna yazı ile bildirilir. Yönetim kurulu tarafından da yedi gün içinde ticaret siciline tescil ettirilir ve ilan olunur. 
+=== ppt/slides/slide14.xml
+ Kurucuların Nitelikleri
+Ayrıca, hem şirketin tek pay sahipli olarak kurulması hem de payların tek kişide toplanması halinde tek pay sahibinin adı, yerleşim yeri ve vatandaşlığı da tescil ve ilan edilir. Aksi halde, doğacak zararlardan bildirimde bulunmayan pay sahibi ile tescil ve ilan ettirmeyen yönetim kurulu sorumludur (md. 338, f. 2). 
+Anonim şirketin kurucusu hem gerçek hem tüzel kişi olabilir. Kurucu olan tüzel kişiler özel hukuk veya kamu hukuku tüzel kişisi olabilir. Ayrıca, gerçek ve tüzel kişilerin yabancı olması anonim şirkette kurucu olmasına mani değildir. 
+=== ppt/slides/slide15.xml
+ Esas Sözleşme
+Üzerlerinde sınırlı ayni bir hak, haciz ve tedbir bulunmayan, nakden değerlendirilebilen ve devrolunabilen, fikrî mülkiyet hakları ile sanal ortamlar da dâhil, malvarlığı unsurları ayni sermaye olarak konulabilir. Hizmet edimleri, kişisel emek, ticari itibar ve vadesi gelmemiş alacaklar ile üzerinde sınırlı ayni hak, haciz veya tedbir bulunan ayınların sermaye olarak konulamayacağı öngörülmüştür. Konulan ayni sermaye ile kuruluş sırasında devralınacak işletmelere ve ayınlara, şirket merkezinin bulunacağı yerdeki asliye ticaret mahkemesince atanan bilirkişilerce değer biçilir. 
+=== ppt/slides/slide16.xml
+ Noter Onayı (Ön Şirketin Oluşması)
+Şirket ticaret siciline kurucu tescille birlikte tüzel kişilik kazanır. Ön şirket halinde kurucular arasında her bir şirketin (bu durumda anonim şirket) kendine has hükümlerinin uygulanmasıdır. Buna karşın henüz tüzel kişilik kazanılmadığından, üçüncü kişilere karşı, adi ortaklık hükümleri uygulanacaktır ve özellikle kurucuların müteselsil sorumluluğu ortaya çıkacaktır. 
+=== ppt/slides/slide17.xml
+Pay Bedelinin Kısmen veya Tamamen Ödenmesi
+Nakden taahhüt edilen payların itibarî değerlerinin en az yüzde yirmi beşi (% 25) tescilden önce, gerisi de şirketin tescilini izleyen yirmi dört ay (2 yıl) içinde ödenir. Payların çıkarma primlerinin tamamı (agio bedelleri) tescilden önce ödenir (md. 344, f. 1). 
+Nakdî ödemeler, bir bankada, kurulmakta olan şirket adına açılacak özel bir hesaba, sadece şirketin kullanabileceği şekilde yatırılır. Taahhüt edilen payların tutarlarının ödendiği, ticaret siciline yöneltilecek bir banka mektubu ile ispatlanır. 
+Banka, bu tutarı, şirketin tüzel kişilik kazandığını bildiren bir sicil müdürlüğü yazısının sunulması üzerine, sadece şirkete öder. Şirket, noter onayı tarihinden itibaren, üç ay içinde tüzel kişilik kazanamadığı takdirde, bu hususu doğrulayan bir sicil müdürlüğü yazısının sunulması üzerine, bedeller banka tarafından sahiplerine geri verilir (md. 345). 
+=== ppt/slides/slide18.xml
+Gerekiyorsa Gümrük ve Ticaret Bakanlığından İzin Alınması
+TTK md. 333’de belirtildiğine göre, Gümrük ve Ticaret Bakanlığının hazırlayacağı tebliğle, faaliyet alanları belirlenip ve ilan edilecek anonim şirketler Bakanlığın izni ile kurulacaktır. Ayrıca, bu şirketlerin esas sözleşme değişiklikleri de aynı Bakanlığın iznine tabidir ve incelemesi yalnızca kanunun emredici hükümlerine aykırılığın var olup olmadığı ile sınırlı kalacaktır. 
+=== ppt/slides/slide19.xml
+ Ticaret Siciline Tescil ve TTSG’ de İlan
+TTK md. 354, f. 1 hükmü uyarınca, şirket sözleşmesinin tamamı, Gümrük ve Ticaret Bakanlığının izniyle kurulacak olan anonim şirketlerde izin alınmasını, diğer şirketlerde md. 335, f. 1’e göre noter onayını izleyen otuz gün içinde şirketin merkezinin bulunduğu yer ticaret siciline tescil ve TTSG’de ilan olunur. 
+Tescil talebini kurucular yöneltir. Sicil memuru tescil için aranılan kanuni koşulların var olup olmadığını incelemekle yükümlüdür. 
+=== ppt/slides/slide20.xml
+Kuruluşta Halka Arz Taahhüdü İle Halka Açılma
+Bu sistem temelde ani kuruluşla aynıdır. Ani kuruştan ayrıldığı nokta, ani kuruluşta payların tamamı ortaklarca taahhüt edilir. Burada ise kurucular payları kuruluş işlemleri tamamlandıktan sonra halka arz etmek üzere taahhüt etmektedirler. Yani halka arz taahhüdüyle kuruluşta da kurucular sermayenin tamamını taahhüt ederler, ancak kuruluş işlemleri tamamlandıktan belli bir süre sonra halka arz gerçekleşmektedir. 
+Halka arz edilmesi düşünülen nakit karşılığı paylar bir, birkaç veya tüm kurucular tarafından taahhüt edilir, ancak bu payların 344 üncü maddeye göre ödenmesi gereken peşin tutarı bankaya yatırılmaz. Çünkü bu payların bedellerinin tamamı, halka satış süresinin sonunda, halktan elde edilecek satış hasılatından ödenecektir. 
+Halka arz Sermaye Piyasası Kanunu hüküm ve tebliğlerine göre yapılır ve satış süresi dahil arz ve satışa ilişkin bütün süreç Sermaye Piyasası Kurulunun gözetim ve denetimi altında gerçekleşir. 
+=== ppt/slides/slide21.xml
+ Anonim Şirketin Kuruluşundan Doğan Sorumluluk
+Anonim şirketin kuruluşundan doğan sorumluluk nedenleri: 
+Belgelerin doğru olmaması (md. 549) 
+Esas sermaye hakkında yanlış beyanlarda bulunulması, (md. 550) 
+Nitelikli kuruluşta değer biçilmesinde hile yapılması (md. 551) 
+Bu hallerde ortaya çıkan yaptırım, tazminattır. Dava hakkına sahip olan şirkettir. Doğrudan zarar gören ortakların ve şirket alacaklılarının da dava açma imkanı bulunmaktadır. (md. 553, f. 1). Şirketin zararı ortaya çıkan hallerde, şirket yanında ortaklardan birinin de tazminat şirkete verilmek üzere dava açmasına izin verilmektedir (TTK md. 555, f. 1).
+=== ppt/slides/slide22.xml
+ Anonim Şirketin Kuruluşundan Doğan Sorumluluk
+Yetkili mahkeme şirketin merkezinin bulunduğu yerdeki ticaret mahkemesidir. 
+Sorumlu olanlara karşı tazminat isteme hakkı, davacının zararı ve sorumluyu öğrendiği tarihten itibaren iki ve her hâlde zararı doğuran fiilin meydana geldiği günden itibaren beş yıl geçmekle zamanaşımına uğrar. (Kurucuların, anonim şirketin kuruluşundan doğan sorumluluklarında zamanaşımı)
+Şu kadar ki, bu fiil cezayı gerektirip, Türk Ceza Kanununa göre daha uzun dava zamanaşımına tabi bulunuyorsa, tazminat davasına da bu zamanaşımı uygulanır (TTK md. 560, f. 1). 

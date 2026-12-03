@@ -1,0 +1,113 @@
+﻿# SOURCE: Slayt 16 TİCARET HUKUKU BİLGİSİ  (Anonim Şirket Denetim Esas Sözleşme Değişiklikleri Pay Sahipliği).pptx
+=== ppt/slides/slide1.xml
+TİCARET HUKUKU BİLGİSİ 
+Anonim Şirket 
+Denetim 
+Esas Sözleşme Değişiklikleri 
+Pay ve Pay sahipliği
+=== ppt/slides/slide2.xml
+Anonim Şirketin Denetimi
+Yeni TTK’da denetçiler anonim şirketin organı olmaktan çıkarılmış, Bakanlar Kurulu tarafından belirlenecek şirketlerin, bağımsız denetim kuruluşları tarafından denetlenmesi esası öngörülmüştür.
+TTK’da iki tür denetçiye yer verilmektedir. Bunlar;
+Denetçi (hesap denetçisi),
+Özel denetçi
+Bahsedilen denetçi türleri yalnızca anonim şirketlerin değil sermaye şirketlerinin (limited, sermayesi paylara bölünmüş (paylı) komandit) tamamı için geçerlidir. (TTK md. 565; md. 635). 
+=== ppt/slides/slide3.xml
+ Denetçilik Sıfatı
+Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumunca bağımsız denetim yapmak üzere yetkilendirilen yeminli mali müşavir veya serbest muhasebeci mali müşavir unvanını taşıyan kişiler veya ortakları bu kişilerden oluşan sermaye şirketleri denetçi olabilirler(md. 400, f. 1). 
+=== ppt/slides/slide4.xml
+Denetçinin Seçimi ve Atanması
+TTK denetçinin görevlendirilmesi konusunda üç yöntem öngörmektedir. Bunlar, 
+Şirket genel kurulu tarafından seçilme
+Yönetim kurulu tarafından seçilme 
+Mahkeme tarafından atanma
+=== ppt/slides/slide5.xml
+Genel Kurul Tarafından Seçilme
+TTK md. 399, f. 1’e göre, denetçi, şirket genel kurulu tarafından seçilecektir. Kanunda ilk denetçinin esas sözleşme ile atanması yöntemi tercih edilmemiştir. Bu sebeple şirketin tüzel kişilik kazanmasının hemen ertesinde toplantı gerçekleştirmesi ve ilk denetçiyi ataması gerekmektedir. 
+Kanuna göre denetçinin, her faaliyet dönemi ve her halde görevini yerine getireceği faaliyet dönemi bitmeden seçilmesi gerekir (md. 399, f. 1). Bu itibarla, denetçi seçimi, her faaliyet dönemi için ayrı ayrı yapılacaktır. Bir başka ifadeyle, birden fazla faaliyet dönemi için denetçi seçimi mümkün olmayacaktır. 
+=== ppt/slides/slide6.xml
+Yönetim Kurulu Tarafından Seçilme 
+Denetçinin, yönetim kurulu tarafından seçilmesi istisnai bir yöntemdir. Denetçinin fesih ihbarında bulunması durumunda, şirket yönetim kurulu hemen geçici bir denetçi seçmek ve seçtiği denetçiyi de genel kurulun onayına sunmak zorundadır (TTK md. 399, f. 9). 
+ Denetçi denetleme sözleşmesini, sadece haklı bir sebep varsa veya kendisine karşı görevden alınma davası açılmışsa feshedebilir. 
+=== ppt/slides/slide7.xml
+Mahkeme Tarafından Seçilme
+Denetçinin mahkeme tarafından atanması da bir diğer istisnai yoldur. Faaliyet döneminin dördüncü ayına kadar genel kurulun denetçi seçmemesi veya seçememesi durumunda denetçi, yönetim kurulunun, yönetim kurulu üyelerinden herhangi birisinin ya da herhangi bir pay sahibinin talebi üzerine, mahkeme tarafından atanacaktır. Aynı esas denetçinin sözleşmeyi feshetmesi, görevlendirme kararının iptal olunması veya butlanına ya da denetçinin kanuni sebeplerle veya diğer herhangi bir nedenle görevini yerine getirememesi veya görevini yapmaktan engellenmesi hallerinde de geçerlidir. Mahkemenin bu konuda vereceği karar kesindir (md. 399, f. 6). 
+=== ppt/slides/slide8.xml
+Fesih Davası
+TTK, şirket yönetim kurulu ile azınlığa, genel kurulca seçilen denetçinin görevden alınması ve yerine yeni denetçi atanmasını talep hakkı da tanımıştır. Buna göre, şirketin merkezinin bulunduğu yerdeki asliye ticaret mahkemesi; yönetim kurulunun ya da azınlığın talebi üzerine, başka bir denetçi atayabilecektir (md. 399, f. 4). Ancak, azınlığın bu davayı açabilmesi için, denetçinin seçimine genel kurulda karşı oy vermiş, karşı oyunu tutanağa geçirtmiş ve seçimin yapıldığı genel kurul toplantısı tarihinden itibaren geriye doğru en az üç aydan beri, şirketin pay sahibi sıfatını taşıyor olması gerekir (md. 399, f. 5). Yönetim kurulu tarafından açılacak görevden alma ve yeni denetçi atama davası için ise böyle bir zorunluluk aranmayacaktır. 
+=== ppt/slides/slide9.xml
+ Denetçi Olması ve Denetim Yapması Yasaklananlar
+On yıl içinde aynı şirkette toplam yedi yıl denetçi olarak seçilen denetçi üç yıl geçmedikçe denetçi olarak yeniden seçilemez. (TTK md. 400, f. 2). 
+=== ppt/slides/slide10.xml
+ Denetçi tarafından Verilebilecek Görüş Yazıları ve Yorum Davası
+Denetçi denetimin sonucunu görüş yazısında açıklar. Görüş yazısı, üç türlü olabilecektir:
+Olumlu görüş yazısı
+Sınırlı olumlu görüş yazısı
+Olumsuz görüş yazısı
+Ayrıca denetçiye görüş vermekten kaçınma imkanı da getirilmektedir. Kaçınma, olumsuz görüşün sonuçlarını doğurur.
+=== ppt/slides/slide11.xml
+Olumsuz Görüş Yazısının Sonuçları
+Olumsuz görüş yazılan hâllerde yönetim kurulu, görüş yazısının kendisine teslimi tarihinden itibaren dört iş günü içinde, genel kurulu toplantıya çağırır ve istifasını sunar. Bunun üzerine genel kurul yeni bir yönetim kurulu seçer. 
+Esas sözleşmede aksi öngörülmemişse, eski yönetim kurulu üyeleri yeniden seçilebilir. Yeni yönetim kurulu altı ay içinde, kanuna, esas sözleşmeye ve standartlara uygun finansal tablolar hazırlatır ve bunları denetleme raporu ile birlikte genel kurula sunar. 
+=== ppt/slides/slide12.xml
+Esas Sermayenin Artırılması
+TTK’da sermaye artırımı, sermaye taahhüdü yoluyla sermaye artırımı, iç kaynaklardan sermaye artırımı ve şarta bağlı sermaye artırımı olmak üzere üç türlüdür. Sermaye artırımına, esas sermaye sisteminde genel kurul; kayıtlı sermaye sisteminde yönetim kurulu karar verir (TTK md. 456, f. 2). 
+Sermaye artırımı, ticaret siciline tescil ile hüküm ifade eder (md. 456, f. 4; md. 355, f. 1). Sermaye artırım kararı üçüncü kişilere karşı tescilden önce hüküm ifade etmez (md. 456, f. 5; md. 455). 
+=== ppt/slides/slide13.xml
+1. Sermaye taahhüdü yoluyla sermaye artırımı.
+ Sermaye taahhüdü yoluyla sermaye artırımında şirkete dışarıdan ayni veya nakdi nitelikte yeni sermaye getirilmektedir
+Payların nakdî bedelleri tamamen ödenmediği sürece sermaye taahhüdü yoluyla sermaye artırılamaz. Sermayeye oranla önemli sayılmayan tutarların ödenmemiş olması ise sermaye artırımına engel teşkil etmez (md. 456, f. 1). 
+=== ppt/slides/slide14.xml
+2. İç kaynaklardan artırım. 
+Bu yöntem TTK md. 462’te düzenlenmiştir. İç kaynaklardan yapılan artırım halinde zaten malvarlığı içerisinde olan ve sermayeye eklenebilecek nitelikteki iç kaynaklar (yedek akçeler, önceki yıldan aktarılan kar, dağıtılmasına karar verilmemiş son yıl karı veya yeniden değerleme fonu), sermayeye eklenmektedir
+Yeni paylar çıkarılarak yapılan artırımda, çıkarılan yeni paylar, mevcut pay sahiplerine bedelsiz (ödemesiz) olarak dağıtılır veya yeni pay çıkartılmaz mevcut payların nominal değerleri yükseltilir. 
+=== ppt/slides/slide15.xml
+ İmtiyazlı Pay - Adi Pay
+Esas sözleşmeye hüküm konularak bir kısım paylara, diğerlerine oranla ek ve üstün bazı haklar tanınabilir (TTK md. 478). Kar payı, tasfiye artığı dağıtımı ve sair hususlarda üstünlükle sağlanmış paylara imtiyazlı (ayrıcalıklı) pay, böyle bir üstünlük tanınmamış paylara ise adi pay denilmektedir. Oy hakkı akımından bir sınırlama bulunur. Buna göre bir paya en çok on beş oy hakkı tanınabilir. Ancak bu sınırlama, kurumlaşmanın gerektirdiği veya haklı bir sebebin ispatlandığı durumlarda uygulanmaz. 
+Oyda imtiyaz bazı hallerde kullanılamaz. Diğer bir ifadeyle bu hallerde imtiyazın etkisizleştiği görülür. Bu üç hal, esas sözleşme değişikliği ile ibra ve sorumluluk davası açılması halleridir (TTK md. 479, f. 3). 
+=== ppt/slides/slide16.xml
+Bedelli Pay - Bedelsiz Pay
+Sermaye artırımlarında, artırılan sermaye şirket içi kaynaklardan (kar, yedek akçeler veya yeniden değerleme fonu) karşılanıyor ise, artırılan kısım karşılığı çıkarılan paylar için ortakların herhangi bir bedel ödemesi gerekmez. Bu paylara bedelsiz (gratis) paylar denir. Bedelsiz paylar sadece mevcut ortaklara dağıtılabilir
+Buna karşılık, dış kaynaklardan sermaye artırımı yapılıyorsa, çıkarılacak yeni paylardan almak isteyen mevcut ortakların (bunların öncelik-rüçhan hakkı bulunmaktadır) ve üçüncü kişilerin, şirkete pay bedellerini ödemeleri gerekir. Bu paylara ise bedelli paylar denilir. 
+=== ppt/slides/slide17.xml
+ Pay Sahibinin Borçları
+Pay sahiplerinin tek borcu sermayeyi koyma borcudur (TTK md. 329). Bu anonim şirketlerde geçerli olan “Tek Borç İlkesi"ni ifade etmektedir. Sermaye borcu ifa edildikten sonra, pay sahipleri, kendi rızaları dışında yeni ve ek sermaye koyma borcu altına sokulamazlar (TTK md. 480, f. 1). Bu sebeple pay sahiplerinin taahhütlerini arttırmak için yapılacak esas sözleşme değişiklikleri, tüm ortakların oybirliğine ihtiyaç gösterir. Tek borç ilkesinin iki istisnası bulunur. Primli (agiolu) paylar (md. 480, f. 1) ve ikincil yükümlülükler (md. 480, f. 4). 
+=== ppt/slides/slide18.xml
+Sermaye Koyma Borcunda Iskat ve Cezai Şart
+Sermaye koyma borcunu yerine getirmemiş pay sahibinin şirketten ıskatının ve cezai şartın uygulanabilmesi için, yönetim kurulu tarafından, mütemerrit pay sahibine, TTSG ve esas sözleşmenin öngördüğü şekilde ilan yoluyla şirketin internet sitesinde de yayımlanacak bir mesajla ihtarda bulunulur. Bu ihtarda, mütemerrit pay sahibinin temerrüde konu olan tutarı bir ay içinde ödemesi, aksi hâlde, ilgili paylara ilişkin haklarından yoksun bırakılacağı ve sözleşme cezasının isteneceği belirtilir (md. 483, f. 1). Nama yazılı pay senetlerinin sahiplerine bu davet ve ihtar, ilan yerine, iadeli taahhütlü mektupla ve internet sitesi mesajı ile yapılır. Bir aylık süre, mektubun alındığı tarihten başlar (md. 483, f. 2). 
+=== ppt/slides/slide19.xml
+Pay Sahibinin Rüçhan Hakkı (Yeni Pay Almada Öncelik Hakkı) 
+Ortakların sermaye artırımları sonucu çıkarılacak yeni paylardan, mevcut payları oranında alma konusunda öncelik hakkına yeni pay alma (rüçhan) hakkı denilir. Rüçhan hakkı devredilebilir (md. 461, f. 4). 
+Genel kurulun, sermayenin artırımına ilişkin kararı ile pay sahibinin rüçhan hakkı, ancak haklı sebepler bulunduğu takdirde ve en az esas sermayenin yüzde altmışının olumlu oyu ile sınırlandırılabilir veya kaldırılabilir. 
+=== ppt/slides/slide20.xml
+Azınlık Hakları
+Azınlık pay sahiplerinin oranı, kapalı ve halka açık ortaklıklar bakımından ayrı ayrı belirlenmektedir. Halka açık ortaklıklarda bu hakkın kullanılmasını kolaylaştırmak amacıyla sermayenin yirmide birine sahip olma aranırken, kapalı ortaklıklarda bu oran onda bir olarak belirlenmiştir. 
+=== ppt/slides/slide21.xml
+Olumsuz Azınlık Hakları
+Azınlığın bir sonuç doğmasını engellemeye yönelik haklarına olumsuz azınlık hakları adı verilir.
+Sermayenin 1/10’una sahip azınlık, genel kurulun, kuruluştan doğan sorumluluk hükümlerince ilgili kişiler hakkında vereceği sulh ve ibra kararını önleyebilir (TTK md. 559).
+=== ppt/slides/slide22.xml
+Olumlu Azınlık Hakları 
+Azınlığın bir sonuç doğmasını sağlayan haklarına olumlu azınlık hakları adı verilmektedir
+=== ppt/slides/slide23.xml
+1- Genel Kurulu Toplantıya Davet ve Gündeme Madde Ekletme (Olumlu Azınlık Hakkı). 
+Azınlık pay sahipleri, yönetim kurulundan, yazılı olarak gerektirici sebepleri ve gündemi belirterek, genel kurulu toplantıya çağırmasını veya genel kurul zaten toplanacak ise, karara bağlanmasını istedikleri konuları gündeme koymasını isteyebilirler. 
+=== ppt/slides/slide24.xml
+2- Genel Kurula Bakanlık Denetçisinin Davet Edilmesi. 
+Genel Kurul Toplantı Yönetmeliğine göre, azınlık pay sahipleri, bakanlık temsilcisinin katılımı zorunlu olmayan genel kurul toplantılarına, bunun katılmasını talep edebilirler. 
+=== ppt/slides/slide25.xml
+3- Özel Denetçi Atanmasını Sağlama. 
+Genel kurulun özel denetim istemini reddetmesi halinde, sermayenin en az onda birini, halka açık anonim şirketlerde yirmide birini oluşturan pay sahipleri veya paylarının itibarî değeri toplamı en az bir milyon TL olan pay sahipleri üç ay içinde şirket merkezinin bulunduğu yer asliye ticaret mahkemesinden özel denetçi atamasını isteyebilir (md. 439, f. 1). 
+=== ppt/slides/slide26.xml
+4- Bilânço Görüşmelerini Erteletme. 
+Finansal tabloların müzakeresi ve buna bağlı konular, azınlık pay sahiplerinin istemi üzerine, genel kurulun bir karar almasına gerek olmaksızın, toplantı başkanının kararıyla bir ay sonraya bırakılır. 
+=== ppt/slides/slide27.xml
+5- Denetçinin Görevden Alınması ve Yeni Denetçi Atanması. 
+Görevden alma ve yeni denetçi atama davası, denetçinin seçiminin TTSG’de ilanından itibaren üç hafta içinde açılır. Azınlığın bu davayı açabilmesi için, denetçinin seçimine genel kurulda karşı oy vermiş, karşı oyunu tutanağa geçirtmiş ve seçimin yapıldığı genel kurul toplantısı tarihinden itibaren geriye doğru en az üç aydan beri, şirketin pay sahibi sıfatını taşıyor olması zorunludur (md. 399, f. 5). 
+=== ppt/slides/slide28.xml
+6- Nama Yazılı Hisse Senedi Basılmasını İsteme Hakkı. 
+Azınlık istemde bulunursa nama yazılı pay senedi bastırılıp tüm nama yazılı pay senedi sahiplerine dağıtılır (md. 486, f. 3). 
+=== ppt/slides/slide29.xml
+7- Haklı Sebeplerle Şirketin Feshini İsteme. 
+Haklı sebeplerin varlığında, azınlık pay sahipleri, şirketin merkezinin bulunduğu yerdeki asliye ticaret mahkemesinden şirketin feshine karar verilmesini isteyebilirler. 
+Mahkeme, fesih yerine, davacı pay sahiplerine, paylarının karar tarihine en yakın tarihteki gerçek değerlerinin ödenip davacı pay sahiplerinin şirketten çıkarılmalarına veya duruma uygun düşen ve kabul edilebilir diğer bir çözüme karar verebilir (md. 531, f. 1). 

@@ -10,7 +10,7 @@ import {
   RotateCcw,
   AlertTriangle,
 } from 'lucide-react';
-import { allQuestions, file1, file2, fileOfTopic, topicById } from '../data';
+import { allQuestions, files, fileOfTopic, topicById } from '../data';
 import type { FileId, Question } from '../data/types';
 import { actions, useProgress } from '../lib/store';
 import { DIFF_LABEL, LETTERS, levelOf, pct, shuffle } from '../lib/progress';
@@ -23,9 +23,10 @@ type Phase = 'setup' | 'running' | 'result';
 export default function ExamSimulator() {
   const p = useProgress();
   const [phase, setPhase] = useState<Phase>('setup');
-  const [fileChoice, setFileChoice] = useState<'file1' | 'file2' | 'both' | 'mistakes'>('both');
+  const [scopeMode, setScopeMode] = useState<'all' | 'custom' | 'mistakes'>('all');
+  const [selectedFiles, setSelectedFiles] = useState<FileId[]>(files.map((f) => f.id));
   const [diffChoice, setDiffChoice] = useState<'all' | 'kolay' | 'orta' | 'zor'>('all');
-  const [countChoice, setCountChoice] = useState<number>(20);
+  const [countChoice, setCountChoice] = useState<number>(25);
 
   const [questions, setQuestions] = useState<Question[]>([]);
   const [index, setIndex] = useState(0);
@@ -41,15 +42,18 @@ export default function ExamSimulator() {
     return () => window.clearInterval(id);
   }, [phase, startedAt]);
 
+  const toggleFile = (fid: FileId) => {
+    setScopeMode('custom');
+    setSelectedFiles((prev) => (prev.includes(fid) ? (prev.length > 1 ? prev.filter((x) => x !== fid) : prev) : [...prev, fid]));
+  };
+
   const getPool = () => {
     let pool: Question[] =
-      fileChoice === 'file1'
-        ? file1.questions
-        : fileChoice === 'file2'
-          ? file2.questions
-          : fileChoice === 'mistakes'
-            ? allQuestions.filter((q) => p.wrongIds.includes(q.id))
-            : allQuestions;
+      scopeMode === 'mistakes'
+        ? allQuestions.filter((q) => p.wrongIds.includes(q.id))
+        : scopeMode === 'custom'
+          ? files.filter((f) => selectedFiles.includes(f.id)).flatMap((f) => f.questions)
+          : allQuestions;
     if (diffChoice !== 'all') pool = pool.filter((q) => q.difficulty === diffChoice);
     return pool;
   };
@@ -57,7 +61,8 @@ export default function ExamSimulator() {
   const pool = getPool();
 
   const startExam = (customQuestions?: Question[]) => {
-    const list = customQuestions ?? shuffle(pool).slice(0, Math.min(countChoice, pool.length));
+    const maxLen = countChoice === 999 ? pool.length : Math.min(countChoice, pool.length);
+    const list = customQuestions ?? shuffle(pool).slice(0, maxLen);
     if (list.length === 0) return;
     setQuestions(list);
     setAnswers({});
@@ -87,14 +92,14 @@ export default function ExamSimulator() {
       .map(([tid]) => tid);
 
     const filesUsed: FileId[] =
-      fileChoice === 'file1' ? ['file1'] : fileChoice === 'file2' ? ['file2'] : ['file1', 'file2'];
+      scopeMode === 'all' ? files.map((f) => f.id) : scopeMode === 'custom' ? selectedFiles : Array.from(new Set(questions.map((q) => fileOfTopic(q.topicId))));
 
     actions.addExam({
       id: `${Date.now()}`,
       date: Date.now(),
       files: filesUsed,
       difficulty: diffChoice,
-      mode: fileChoice === 'mistakes' ? 'mistakes' : 'normal',
+      mode: scopeMode === 'mistakes' ? 'mistakes' : 'normal',
       total: questions.length,
       correct: records.filter((r) => r.correct).length,
       durationSec,
@@ -105,40 +110,83 @@ export default function ExamSimulator() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  // ─────────────────── SETUP SCREEN ───────────────────
   if (phase === 'setup') {
     return (
       <div className="space-y-6">
         <PageHeader
           icon={<GraduationCap className="h-6 w-6" />}
-          titleAr="محاكاة الامتحان الجامعي"
+          titleAr="محاكاة الامتحان الجامعي (Slayt 10 – 18)"
           titleTr="Ticaret Hukuku Sınav Simülatörü"
-          desc="اختبار تفاعلي حقيقي يعرض سؤالاً واحداً في كل مرة بخمسة خيارات (A–E)، دون إظهار أي إجابة صحيحة قبل تسليم الاختبار."
+          desc="اختر امتحاناً شاملاً لجميع المحاضرات أو حدّد ملفاً واحداً أو عدة ملفات معاً، مع حجب الإجابات الصحيحة تماماً حتى إنهاء الامتحان."
         />
 
         <div className="card space-y-6 p-6">
           <div>
             <label className="block text-sm font-bold text-ink-900">1. اختر نطاق الامتحان:</label>
-            <div className="mt-2.5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="mt-2.5 grid gap-3 sm:grid-cols-3">
               {[
-                { id: 'both', title: 'الملفان معاً (شامل)', sub: `${allQuestions.length} سؤالاً متاحاً` },
-                { id: 'file1', title: 'الملف الأول فقط', sub: `${file1.questions.length} سؤالاً · Şirket & Adi Şirket` },
-                { id: 'file2', title: 'الملف الثاني فقط', sub: `${file2.questions.length} سؤالاً · Ticaret Şirketleri` },
+                { id: 'all', title: 'جميع الملفات التسعة (شامل)', sub: `${allQuestions.length} سؤالاً · Slayt 10–18` },
+                { id: 'custom', title: 'تحديد ملف أو عدة ملفات', sub: `${selectedFiles.length} ملفات مختارة` },
                 { id: 'mistakes', title: 'أخطائي السابقة فقط', sub: `${p.wrongIds.length} سؤالاً للمراجعة` },
               ].map((opt) => (
                 <button
                   key={opt.id}
                   type="button"
-                  onClick={() => setFileChoice(opt.id as typeof fileChoice)}
+                  onClick={() => setScopeMode(opt.id as typeof scopeMode)}
                   className={`rounded-2xl border p-4 text-right transition ${
-                    fileChoice === opt.id ? 'border-ink-900 bg-ink-900 text-white' : 'border-ink-100 bg-ink-50/50 hover:border-accent-300'
+                    scopeMode === opt.id ? 'border-ink-900 bg-ink-900 text-white' : 'border-ink-100 bg-ink-50/50 hover:border-accent-300'
                   }`}
                 >
                   <div className="text-sm font-bold">{opt.title}</div>
-                  <div className={`mt-1 text-xs ${fileChoice === opt.id ? 'text-accent-300' : 'text-ink-500'}`}>{opt.sub}</div>
+                  <div className={`mt-1 text-xs ${scopeMode === opt.id ? 'text-accent-300' : 'text-ink-500'}`}>{opt.sub}</div>
                 </button>
               ))}
             </div>
+
+            {scopeMode === 'custom' && (
+              <div className="mt-3 rounded-2xl border border-ink-100 bg-ink-50/50 p-4">
+                <div className="mb-2.5 flex flex-wrap items-center justify-between gap-2 text-xs">
+                  <span className="font-bold text-ink-700">حدّد الملفات التي تريد الاختبار فيها:</span>
+                  <div className="flex gap-2">
+                    <button
+                      type="button"
+                      onClick={() => setSelectedFiles(files.map((f) => f.id))}
+                      className="font-semibold text-accent-700 hover:underline"
+                    >
+                      تحديد الكل
+                    </button>
+                    <span>·</span>
+                    <button
+                      type="button"
+                      onClick={() => setSelectedFiles(['file5', 'file6', 'file7', 'file8'])}
+                      className="font-semibold text-ink-600 hover:underline"
+                    >
+                      ملفات المساهمة فقط (14–17)
+                    </button>
+                  </div>
+                </div>
+                <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+                  {files.map((f) => {
+                    const checked = selectedFiles.includes(f.id);
+                    return (
+                      <button
+                        key={f.id}
+                        type="button"
+                        onClick={() => toggleFile(f.id)}
+                        className={`flex items-center justify-between rounded-xl border px-3 py-2 text-right text-xs transition ${
+                          checked ? 'border-ink-900 bg-white font-bold text-ink-900 ring-1 ring-ink-900' : 'border-ink-200 bg-white/60 text-ink-600'
+                        }`}
+                      >
+                        <span className="truncate">
+                          {f.labelAr} · {f.titleTr}
+                        </span>
+                        <span className="mr-2 shrink-0 font-tr text-[11px] text-accent-700">({f.questions.length})</span>
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+            )}
           </div>
 
           <div className="grid gap-6 sm:grid-cols-2">
@@ -168,16 +216,16 @@ export default function ExamSimulator() {
             <div>
               <label className="block text-sm font-bold text-ink-900">3. عدد الأسئلة:</label>
               <div className="mt-2.5 flex flex-wrap gap-2">
-                {[10, 15, 20, 30, 54].map((n) => (
+                {[10, 20, 25, 40, 60, 999].map((n) => (
                   <button
                     key={n}
                     type="button"
                     onClick={() => setCountChoice(n)}
-                    className={`rounded-xl px-4 py-2 font-tr text-xs font-bold transition ${
+                    className={`rounded-xl px-3.5 py-2 font-tr text-xs font-bold transition ${
                       countChoice === n ? 'bg-accent-500 text-white' : 'bg-ink-50 text-ink-700 hover:bg-ink-100'
                     }`}
                   >
-                    {n === 54 ? `الكل (${pool.length})` : n}
+                    {n === 999 ? `الكل (${pool.length})` : n}
                   </button>
                 ))}
               </div>
@@ -187,7 +235,10 @@ export default function ExamSimulator() {
           <div className="flex flex-wrap items-center justify-between gap-4 border-t border-ink-100 pt-5">
             <div className="text-xs text-ink-500">
               عدد الأسئلة الجاهزة حسب اختيارك:{' '}
-              <strong className="font-tr text-ink-900">{Math.min(countChoice, pool.length)}</strong> سؤالاً
+              <strong className="font-tr text-ink-900">
+                {countChoice === 999 ? pool.length : Math.min(countChoice, pool.length)}
+              </strong>{' '}
+              سؤالاً
             </div>
             <button type="button" disabled={pool.length === 0} onClick={() => startExam()} className="btn-accent px-6 py-3">
               <Play className="h-4 w-4" />
@@ -199,7 +250,6 @@ export default function ExamSimulator() {
     );
   }
 
-  // ─────────────────── RUNNING EXAM SCREEN ───────────────────
   if (phase === 'running') {
     const q = questions[index];
     const answeredCount = Object.keys(answers).length;
@@ -207,7 +257,6 @@ export default function ExamSimulator() {
 
     return (
       <div className="space-y-5">
-        {/* Top Exam Bar */}
         <div className="card flex flex-wrap items-center justify-between gap-3 p-4">
           <div className="flex items-center gap-3">
             <span className="rounded-xl bg-ink-900 px-3 py-1.5 font-tr text-xs font-bold text-accent-300">
@@ -243,7 +292,6 @@ export default function ExamSimulator() {
 
         <ProgressBar value={(index + 1) / questions.length} />
 
-        {/* Question Card */}
         <div className="card p-6">
           <Tr className="whitespace-pre-line text-base font-semibold leading-relaxed text-ink-900 sm:text-lg">
             <span className="mr-2 font-bold text-accent-700">Soru {index + 1}:</span>
@@ -293,7 +341,6 @@ export default function ExamSimulator() {
           </div>
         </div>
 
-        {/* Question Navigator Grid */}
         <div className="card p-4">
           <div className="mb-2.5 text-xs font-bold text-ink-600">خريطة الأسئلة (الأخضر الداكن = تمت الإجابة عنه):</div>
           <div className="flex flex-wrap gap-1.5">
@@ -323,7 +370,6 @@ export default function ExamSimulator() {
     );
   }
 
-  // ─────────────────── RESULT & REVIEW SCREEN ───────────────────
   const correct = questions.filter((q) => answers[q.id] === q.answer).length;
   const ratio = questions.length ? correct / questions.length : 0;
   const lvl = levelOf(ratio);
@@ -336,7 +382,6 @@ export default function ExamSimulator() {
 
   return (
     <div className="space-y-6">
-      {/* Score Summary */}
       <div className="card p-6 sm:p-8">
         <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
           <div className="flex items-center gap-5">
@@ -367,7 +412,6 @@ export default function ExamSimulator() {
           </div>
         </div>
 
-        {/* Weak Topics Diagnosis */}
         {weakTopics.length > 0 && (
           <div className="mt-6 rounded-2xl border border-amber-200 bg-amber-50/70 p-4">
             <div className="mb-2 flex items-center gap-2 text-xs font-bold text-amber-900">
@@ -394,7 +438,6 @@ export default function ExamSimulator() {
         )}
       </div>
 
-      {/* Detailed Answer Review */}
       <div className="space-y-4">
         <h2 className="text-lg font-bold text-ink-900">التصحيح التفصيلي والشرح الأكاديمي للإجابات</h2>
         {questions.map((q, idx) => {

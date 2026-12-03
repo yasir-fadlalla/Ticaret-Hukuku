@@ -1,0 +1,83 @@
+﻿# SOURCE: Slayt 12 TİCARET HUKUKU BİLGİSİ  (Kollektif Şirket).pptx
+=== ppt/slides/slide1.xml
+TİCARET HUKUKU BİLGİSİ 
+Kollektif Şirket
+=== ppt/slides/slide2.xml
+ Tanımı 
+TTK md. 211’de kollektif şirket şöyle tanımlanır: “Kollektif şirket ticari bir işletmeyi bir ticaret unvanı altında işletmek amacıyla, gerçek kişiler arasında kurulan ve ortaklarından hiçbirinin sorumluluğu şirket alacaklılarına karşı sınırlanmamış olan şirkettir”. 
+Kollektif şirket şahıs şirketidir. Ortakları şirket borçlarından ikinci derecede ancak sınırsız sorumluluk taşırlar. 
+=== ppt/slides/slide3.xml
+ Ortaklar
+Kollektif şirketler en az iki kişi ile kurulurlar. Ancak, kollektif şirket, ortaklarının birbirine güvenine dayalı bir şirket tipi olduğu için ortak sayısı çoğu kez üç veya dördü aşmaz. 
+Kollektif şirket ortakları mutlaka gerçek kişi olmalıdır. Tüzel kişiler kollektif şirket ortağı olamazlar. Ticaret şirketleri içinde ortaklarının mutlaka gerçek kişi olmasının arandığı tek ortaklık tipi kollektif şirketlerdir. 
+=== ppt/slides/slide4.xml
+ Konu ve Sermaye
+Kollektif şirket ticari işletme işletmek üzere kurulurlar. Esnaf işletmesi işletmek için kollektif şirket kurulamaz. 
+Kollektif şirketin işlettiği ticari işletmenin sahip olması gerektiği minimum sermaye miktarı konusunda ise kanunda bir hüküm öngörülmemiştir. 
+Kollektif şirkete parasal değeri olan her şey sermaye olarak getirilebilir. Dolayısıyla nakdi ve ayni sermaye değerleri getirilebildiği gibi, emek ve ticari itibar gibi parayla ölçülmesi mümkün olmayan değerler de, bu şirkete sermaye olarak konulabilecektir. 
+=== ppt/slides/slide5.xml
+ Kollektif Şirketin Kuruluşu
+Kollektif şirket bir ticaret şirketi olduğu için kuruluşu belli bir merasime tabidir.
+Kollektif şirket ortaklar arasında kurulan bir sözleşmeyle kurulur. Bu sözleşme yazılı şekilde olmak zorundadır (TTK md. 212). Yazılı şekle uyulmazsa bu şirket kollektif şirket değil adi şirket olarak nitelendirilir (TTK md. 214, f. 1). 
+=== ppt/slides/slide6.xml
+Yöneticilerin Belirlenmesi 
+Kollektif şirketin işlerinin görülmesi veya şirketin yönetilmesi bakımından yöneticilerin belirlenmesinde üç ayrı yöntemden birisi geçerli olur (TTK md. 218, f. 1). 
+Birisi, yöneticilerin şirket sözleşmesiyle belirlenmesidir. Diğeri, yöneticilerin ortaklar kurulu kararıyla belirlenmesidir. Nihayet, eğer şirket sözleşmesiyle veya sonradan ortaklar kurulu kararıyla yönetici belirlenmemişse kanun gereği her bir ortak kollektif şirketin yöneticisidir (TTK md. 160). 
+=== ppt/slides/slide7.xml
+Yönetim Yetkisinin Sona Ermesi 
+Kollektif şirkette yönetici ortak hangi yöntemle atanmışsa yönetim görevinin sona ermesinde veya kısıtlanmasında aynı yöntem geçerli olur. 
+Buna göre yönetici ya da yöneticiler şirket sözleşmesiyle belirlenmişse yönetici ancak şirket sözleşmesi değiştirilerek görevden alınabilir. Şirket sözleşmesini değiştirmek için ortakların oybirliği kararına ihtiyaç vardır (TTK md. 226, f. 2). Bu yönetici ortağın onayı alınmaksızın, adi çoğunluk elde edilerek yöneticinin görevden uzaklaştırılması veya yetkilerinin kısıtlanması mümkün değildir. Bu durumda elde bulunan tek çözüm, görevin yerine getirilmesinde basiretsizlik, ağır ihmal veya yönetimde yetersizlik gibi haklı bir nedene dayalı olarak mahkemeden bir azil kararı almak olacaktır (TTK md. 219, f. 1). 
+Yönetici ortak ortaklar kurulu kararına istinaden atanmışsa yine ortaklar kurulunun oy çokluğuyla alacağı kararla görevden uzaklaştırılabilir veya yetkileri sınırlandırılabilir (TTK md. 220, f. 1). 
+=== ppt/slides/slide8.xml
+ Kar Hakkı ve Zarara Katılma Borcu
+Yönetici ortaklar, faaliyet dönemi sonunda şirketin finansal tablolarını hazırlayıp ortaklar kurulunun onayına sunacaklardır. Finansal tablolar ortakların çoğunluğunun onayı ile kesinleşir. Aynı toplantıda kârın dağıtımı da karara bağlanır. Ortaklar, bu kararın kanuna, şirket sözleşmesine, şirket kararlarına veya dürüstlük kuralına aykırı olması hâlinde, kârın kullanılması hakkındaki karar tarihinden itibaren üç ay içinde iptal davası açabilirler (TTK md. 227, f. 1). 
+Kar ve zararın ne şekilde dağıtılacağı şirket sözleşmesiyle belirlenmişse ona göre hareket edilir. Sadece emeğini kollektif şirkete sermaye olarak getirmiş ortağın zarardan muafiyetine dair sözleşme hükümleri ise geçerlidir. 
+Şirket sözleşmesinde yalnızca karın nasıl dağıtılacağı veya yalnızca zararın nasıl paylaşılacağı belirlenmişse bu, diğeri için de geçerli olur. 
+=== ppt/slides/slide9.xml
+ Kar Hakkı ve Zarara Katılma Borcu
+Kar ve zararın paylaştırılması konusunda yukarıdaki yöntemlerden hiç birisi benimsenmemişse yasal olarak her bir ortak koymuş oldukları sermaye miktarına bakılmaksızın kar ve zarardan eşit pay alır (TBK md. 623). 
+Ortaklar oybirliği ile karar almadıkça hiçbir ortak, sermayesinden eksilen kısmı tamamlamaya zorlanamaz. Sermayenin zararla eksilen kısmı, aksine karar yoksa, gerçekleşecek kâr ile kapatılır (TTK md. 229). 
+=== ppt/slides/slide10.xml
+Denetleme Hakkı 
+Kollektif şirkette ortaklar yönetim hakkına sahip olmasalar bile şirketi denetleme hakkına sahiptir (TTK md. 225, f. 1). Ortağın denetleme hakkı vazgeçilmez bir haktır. 
+=== ppt/slides/slide11.xml
+Rekabet Yasağı
+Hiçbir ortak şirket konusuna giren bir işi kendi adına veya başkası hesabına yapamaz; aynı işle uğraşan bir başka şirkete sınırsız sorumlu ortak olarak da giremez. Anonim veya limited şirketlere ortak olmalarına ise engel yoktur, fakat bu şirketlere yönetici olamazlar. Rekabet yasağının kapsamına kollektif şirket sözleşmesindeki yazılı faaliyet konuları değil, şirketin fiilen yürüttüğü faaliyet konuları girer. 
+=== ppt/slides/slide12.xml
+Şirkete Yeni Ortak Alınması 
+Kollektif şirkete yeni ortak alınabilir. Bu ise şirket sözleşmesinin değiştirilmesini gerektirir ve yeni ortak almaya dair kararın oybirliğiyle alınması icap eder (TTK md. 226, f. 2). 
+=== ppt/slides/slide13.xml
+Çıkma 
+Çıkma, bir ortağın kendi isteğiyle şirketteki payını alarak şirketten ayrılmasıdır. Bunun için şirket sözleşmesinde bir düzenlemenin olması gerekir. Böylece sözleşmedeki koşullar yerine getirilerek şirketten çıkılabilecektir. 
+Sözleşmede çıkmaya dair bir düzenleme bulunmuyorsa, ortak diğer bütün ortakların onayıyla ortaklıktan çıkabilir. Diğer ortaklar bu talebi reddederlerse çıkmak isteyen ortak mahkemeye başvurarak şirketin sona erdirilmesini istemelidir (TTK md. 245). 
+=== ppt/slides/slide14.xml
+Çıkarma
+Çıkarma, ortağın isteği dikkate alınmaksızın onun şirketle olan ilişkisini kesmektir. Çıkarma sebepleri TTK’nda sayılmıştır:
+- Bir ortağın iflası (TTK md. 254, f. 1) 
+- Ortağın kendi şahsından kaynaklanan haklı sebeplerin var olması (TTK md. 255) 
+- Belirsiz süreli şirketlerde ortağın fesih bildiriminde bulunması (TTK md. 256, f. 1). 
+- Ortağın şahsi alacaklısının sürenin uzatılmasına itirazda bulunması ve şirketin feshini talep etmesi (TTK md. 256, f. 2). 
+Öngörülen bu hallerden birisinin varlığı halinde, ortaklar aralarında aldıkları oybirliği kararıyla ilgili ortağı şirketten çıkarabilirler. Çıkarma kararına ilişkin oylamada çıkarılan ortağın oyu dikkate alınmaz. 
+=== ppt/slides/slide15.xml
+Ortaklar Arasındaki Değişikliklerin Sonuçları
+Şirkete yeni ortağın alınması halinde yeni giren ortak, ortak olduğu andan itibaren şirketin bütün borçlarından sorumlu olur. Bu sorumluluk şirkete girmeden önceki borçları da kapsamaktadır. 
+Şirketin borçları için, şirket alacaklılarının ortaklara ileri sürebilecekleri istem hakları, ortağın şirketten ayrılmasının, şirketin sona erdiğinin veya iflasının ilan edildiğinin TTSG’de yayımlanmasından itibaren üç yıl geçmesiyle zamanaşımına uğrar.
+=== ppt/slides/slide16.xml
+ Şirketin Temsili 
+Kollektif şirket bir tüzel kişi olduğu için şirket adına yapılacak işlemler temsilcileri vasıtasıyla gerçekleştirilir. Şirketi temsilen yapılan işlemlerden temsilciler değil şirket sorumlu olur yani hakları edinir ve borçlardan sorumlu olur (TTK md. 234, f. 1). Bir ortağın şirkete ait görevlerini yerine getirirken işlediği haksız fiillerden şirket de doğrudan doğruya sorumludur (md. 234, f. 2) 
+=== ppt/slides/slide17.xml
+ Ortakların Sorumluluğu
+Kollektif şirkette ortakların sorumluluğu şu şekilde belirtilir: Sınırsız, müteselsil, şahsi, ikinci derecede sorumluluk. 
+Kollektif şirket tüzel kişi olduğu için kendi borçlarından dolayı sahip olduğu malvarlığı ile birinci derecede sorumludur (TTK md. 237, f. 1). Şirket borçları şirket malvarlığından karşılanamazsa ortakların malvarlığına müracaat edilir. Bundan dolayı ortakların şirket borçlarından sorumluluğu ikinci derecededir. 
+=== ppt/slides/slide18.xml
+Bu kuralın istisnaları
+Ortakların şirket borçlarından sorumluluğu bazen ikinci dereceden birinci dereceye de çıkabilir. Aşağıdaki hallerden birinin varlığı halinde alacaklıların önce şirketi takip etmesine gerek yoktur, doğrudan ortaklara müracaat edebilirler. Ortakların birinci derecede şirket borçlarından sorumluluğuna yol açan haller (TTK md. 237, f. 1):
+Şirkete karşı yapılan icra takibinin sonuçsuz kalması ve 
+Şirketin herhangi bir nedenle sona ermesidir. 
+=== ppt/slides/slide19.xml
+ Kollektif Şirketin Sona Ermesi
+Kollektif şirket kanunda veya şirket sözleşmesinde öngörülen hallerden birini varlığı halinde sona erer. Sona eren şirket hemen ortadan kalkmaz, tasfiye haline girer. 
+=== ppt/slides/slide20.xml
+ Kollektif Şirketin Sona Ermesinin Sonuçları 
+Kollektif şirketin sona ermesi ortaklar tarafından ticaret siciline tescil ve ilan edilir (TTK md. 250, f. 1). Şirketin sona ermesiyle birlikte ortakların şirketi yönetme ve temsil yetkileri son bulacağından, buna rağmen şirket adına işlem yapmayı sürdüren ortaklar sınırsız ve müteselsil sorumluluk altına girmiş olurlar (TTK md. 251, f. 1). 
+Kollektif şirketin sona ermesi aynı zamanda ortakların şirket borçlarından dolayı birinci derecede sorumlu olmalarının yolunu açar. Böylece şirket alacaklıları artık doğrudan ortakların şahsi malvarlıklarına el koyabilme imkânına kavuşurlar. 

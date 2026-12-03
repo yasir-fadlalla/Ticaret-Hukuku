@@ -1,17 +1,18 @@
 import { useState } from 'react';
 import { Zap, Search, Printer } from 'lucide-react';
 import { files } from '../data';
+import type { FileId } from '../data/types';
 import { PageHeader } from '../components/ui';
 import { RichText, Tr } from '../components/RichText';
 
 type SectionKey = 'ezber' | 'tanimlar' | 'maddeler' | 'istisnalar' | 'summaries';
 
 export default function QuickReview() {
-  const [fileScope, setFileScope] = useState<'both' | 'file1' | 'file2'>('both');
+  const [fileScope, setFileScope] = useState<'all' | FileId>('all');
   const [tab, setTab] = useState<SectionKey>('ezber');
   const [query, setQuery] = useState('');
 
-  const selectedFiles = fileScope === 'both' ? files : files.filter((f) => f.id === fileScope);
+  const selectedFiles = fileScope === 'all' ? files : files.filter((f) => f.id === fileScope);
   const q = query.trim().toLowerCase();
 
   const match = (a: string, b = '') => !q || a.toLowerCase().includes(q) || b.toLowerCase().includes(q);
@@ -20,9 +21,9 @@ export default function QuickReview() {
     <div className="space-y-6">
       <PageHeader
         icon={<Zap className="h-6 w-6" />}
-        titleAr="المراجعة السريعة الشاملة قبل الامتحان"
+        titleAr="المراجعة السريعة الشاملة قبل الامتحان (Slayt 10 – 18)"
         titleTr="Sınav Öncesi Hızlı Tekrar Merkezi"
-        desc="جميع الأرقام والمدد والنِصَب والتعريفات والمواد القانونية والاستثناءات من الملفين الأول والثاني في شاشة واحدة."
+        desc="جميع الأرقام والمدد والنِصَب والتعريفات والمواد القانونية والاستثناءات من جميع محاضرات المادة التسع في شاشة واحدة."
       >
         <button onClick={() => window.print()} className="btn-ghost self-start">
           <Printer className="h-4 w-4" />
@@ -30,23 +31,26 @@ export default function QuickReview() {
         </button>
       </PageHeader>
 
-      {/* Filter Bar */}
       <div className="card space-y-4 p-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex flex-wrap gap-1.5">
-            {[
-              { id: 'both', label: 'الملفان معاً' },
-              { id: 'file1', label: 'الملف الأول فقط' },
-              { id: 'file2', label: 'الملف الثاني فقط' },
-            ].map((f) => (
+            <button
+              onClick={() => setFileScope('all')}
+              className={`rounded-xl px-3 py-1.5 text-xs font-bold transition ${
+                fileScope === 'all' ? 'bg-accent-500 text-white' : 'bg-ink-50 text-ink-700 hover:bg-ink-100'
+              }`}
+            >
+              جميع الملفات (10–18)
+            </button>
+            {files.map((f) => (
               <button
                 key={f.id}
-                onClick={() => setFileScope(f.id as typeof fileScope)}
-                className={`rounded-xl px-3 py-1.5 text-xs font-bold transition ${
+                onClick={() => setFileScope(f.id)}
+                className={`rounded-xl px-2.5 py-1.5 text-xs font-bold transition ${
                   fileScope === f.id ? 'bg-accent-500 text-white' : 'bg-ink-50 text-ink-700 hover:bg-ink-100'
                 }`}
               >
-                {f.label}
+                {f.shortTitle}
               </button>
             ))}
           </div>
@@ -86,12 +90,11 @@ export default function QuickReview() {
         </div>
       </div>
 
-      {/* Content */}
       <div className="space-y-8">
         {selectedFiles.map((f) => (
           <section key={f.id} className="space-y-3">
             <div className="flex items-center gap-2">
-              <span className="chip bg-ink-900 text-accent-300 ring-ink-800">{f.shortTitle}</span>
+              <span className="chip bg-ink-900 text-accent-300 ring-ink-800">{f.labelAr}</span>
               <h2 className="text-base font-bold text-ink-900">{f.titleAr}</h2>
             </div>
 

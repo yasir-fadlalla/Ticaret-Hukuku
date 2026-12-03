@@ -1,0 +1,136 @@
+﻿# SOURCE: Slayt 18 TİCARET HUKUKU BİLGİSİ  (Limited Şirket).pptx
+=== ppt/slides/slide1.xml
+TİCARET HUKUKU BİLGİSİ 
+Limited Şirket 
+=== ppt/slides/slide2.xml
+ Tanımı 
+Limited şirket, bir veya daha çok gerçek veya tüzel kişi tarafından bir ticaret unvanı altında kurulur. Esas sermayesi belirli olup, bu sermaye esas sermaye paylarının toplamından oluşur. Ortaklar, şirket borçlarından sorumlu değillerdir. Ortakların sorumluluğu koymayı taahhüt ettiği sermaye payı ile sınırlı ve sadece ortaklığa karşıdır. Tüzel kişiliğe sahiptir.
+=== ppt/slides/slide3.xml
+Özellikleri 	
+Bu tanım ışığında limited şirketlerin özellikleri şu şekilde belirtilebilir:
+Limited şirkete gerçek veya tüzel kişiler ortak olabilir (md. 573 f. 1). Tek kişiyle limited şirketin kurulabilir. 
+Limited şirketlerde ortak sayısı 50 ile sınırlandırılmıştır.
+=== ppt/slides/slide4.xml
+ Genel Özellikleri
+Limited şirket, kanunen yasaklanmamış veya başka bir şirket türüne özgülenmemiş her türlü ekonomik amaç ve konu için kurulabilir. Bu anlamda limited şirket, anonim şirkete ayrılan sigortacılık, bankacılık, finansman şirketi, yatırım ortaklığı ve aracı kurum gibi faaliyetler yapamaz. 
+=== ppt/slides/slide5.xml
+ Genel Özellikleri
+Limited şirket bir sermaye şirketidir. Bu nedenle de ne kadar asgari sermayeye sahip olması gerektiği Kanunda belirtilmiştir. Bu rakam 50.000 TL’dir. Şu halde limited şirket, en az bu rakamla kurulur. Sermayenin daha fazla olması mümkündür. Üst sınırı yoktur. Esas sözleşmede sermaye miktarının mutlaka gösterilmesi gerekir.
+Esas sermaye paylarının itibari değeri en az 25 TL’dir.
+=== ppt/slides/slide6.xml
+ Genel Özellikleri
+Limited şirketlere nakdi sermaye getirilebildiği gibi ayni sermaye de getirilebilir. Nitekim TTK md. 581’e göre, üzerlerinde sınırlı ayni bir hak, haciz veya tedbir bulunmayan; nakden değerlendirilebilen ve devrolunabilen, fikrî mülkiyet hakları ile sanal ortamlar ve adlar da dâhil, malvarlığı unsurları ayni sermaye olarak konulabilir. Buna karşın, hizmet edimleri, kişisel emek, ticari itibar ve vadesi gelmemiş alacaklar ise sermaye olamaz.
+=== ppt/slides/slide7.xml
+ Organları
+TTK iki zorunlu organ öngörmektedir. Bunlar Genel Kurul (TTK md. 616-622) ve Müdürlerdir (TTK md. 623-632).
+=== ppt/slides/slide8.xml
+ Genel Kurul
+Genel kurul limited şirketin karar organıdır. Tüm ortakların katılması ile oluşur. Sözleşmenin değiştirilmesi, sermayenin azaltılması veya artırılması, kar dağıtımına karar verilmesi, müdürlerin ibrası  gibi konularda genel kurul yetkilidir. 
+=== ppt/slides/slide9.xml
+ Genel Kurul
+Limited şirketlerde genel kurul olağan ve olağanüstü olmak üzere iki şekilde toplanır. Olağan genel kurul toplantısının her yıl için hesap döneminin sona ermesinden itibaren üç ay içinde ve en az senede bir kez yapılması gerekmektedir (md. 617 f. 1). 
+Olağanüstü genel kurul toplantısı ise, şirket sözleşmesi uyarınca ve gerektikçe her zaman için yapılabilir (md. 617 f. 1). Herhangi bir ortak sözlü görüşme isteminde bulunmadıkça, limited şirketlerde genel kurul kararları, ortaklardan birinin gündem maddesi ile ilgili önerisine diğer ortakların yazılı onayları alınmak suretiyle de verilebilir. Aynı önerinin tüm ortakların onayına sunulması kararın geçerliliği için şarttır (md. 617 f. 4).
+=== ppt/slides/slide10.xml
+ Genel Kurul
+Limited şirketlerde toplantı ve karar yetersayısı konusunda, genel karar yetersayısı ve özel karar yetersayısı olmak üzere ikili bir ayırıma gidilmiştir. Her iki duruma ilişkin genel kurul toplantı ve karar yetersayıları aşağıda sırasıyla açıklanmıştır.
+=== ppt/slides/slide11.xml
+Genel Yetersayı. 
+Kanun veya şirket sözleşmesinde aksi öngörülmediği takdirde, seçim kararları dâhil, tüm genel kurul kararları, toplantıda temsil edilen oyların salt çoğunluğu ile alınır (md. 620 f. 1). 
+Esas Sözleşme Değişikleri:
+TK’nın 589/1. maddesi uyarınca limited ortaklık sözleşmesinde yer alan hükümler “esas sermayenin üçte ikisini temsil eden ortakların” kararıyla değiştirilir. 
+=== ppt/slides/slide12.xml
+Oy Hakkının Hesabı
+Ortakların oy hakkı esas sermaye paylarının itibarî değerine göre hesaplanır. Şirket sözleşmesinde daha yüksek bir tutar öngörülmemişse her yirmi beş Türk Lirası bir oy hakkı verir. Şirket sözleşmesi oy hakkını, itibarî değerden bağımsız olarak her esas sermaye payına bir oy hakkı düşecek şekilde de belirleyebilir. Bu hâlde en küçük esas sermaye payının itibarî değeri, diğer esas sermaye paylarının itibarî değerleri toplamının onda birinden az olamaz (md. 618 f. 2). Oyda imtiyaz, denetçilerin seçimi, özel denetçi seçimi ve sorumluluk davası açılması hakkında karar verilmesi durumlarında uygulanmaz.
+=== ppt/slides/slide13.xml
+Oy Hakkının Hesabı
+Bazı hallerde oy hakkı kullanılamaz. Herhangi bir şekilde şirket yönetimine katılmış bulunanlar, müdürlerin ibralarına ilişkin kararlarda oy kullanamazlar (md. 619 f. 1). Şirketin kendi esas sermaye payını iktisabına ilişkin kararlarda, esas sermaye payını devreden ortak oy kullanamaz (md. 619 f. 2). Ortağın bağlılık yükümüne veya rekabet yasağına aykırı faaliyetlerde bulunmasını onaylayan kararlarda ilgili ortak oy kullanamaz (md. 619 f. 3).
+=== ppt/slides/slide14.xml
+İptal Davası Açma Hakkı
+TTK’nın anonim şirket genel kurul kararlarının butlanına ve iptaline ilişkin hükümleri, kıyas yoluyla limited şirketlere de uygulanır (md. 622 f. 1).
+=== ppt/slides/slide15.xml
+ Müdürler
+Müdür ya da müdürler limited şirketin yönetim ve temsil organıdır. Müdürlerin birden fazla olması mümkündür. En az bir ortağın müdürler kurulunda bulunması zorunludur (TTK md. 623 f. 1). Müdürün birden fazla olması halinde onların bir kurul oluşturacağı belirtilmiş ve anonim şirket yönetim kuruluna benzer bir işleyiş kuralına bağlanmıştır (md. 624). 
+=== ppt/slides/slide16.xml
+Müdürlerin Atanmaları
+Limited şirketin kuruluşunda müdürlerin şirket sözleşmesiyle atanması zorunludur. Müdürler sözleşmeyle belli bir süre için atanabileceği gibi süresiz de atanabilirler. Belirli bir süre için atanan müdürlerin görevi sürenin dolması ile sona erer. 
+Müdürlük vasfı müdürün ölümü, iflas etmesi, fiil ehliyetini kaybetmesi veya ehliyetinin kısıtlanması ya da üyelik için gerekli kanuni koşulları yitirmesi halinde kendiliğinden sona erecektir. Müdür istifa ederek görevinden çekilirse bu sıfatı sona erer. Müdürler genel kurul tarafından olağan çoğunlukla her zaman görevden alınabilirler. Haklı sebep varsa müdürün azli mahkemeden de istenebilir.
+Bu durumda genel kurul tarafından yeni müdür seçilecektir (md. 616 f. 1 bend b). 
+=== ppt/slides/slide17.xml
+ Müdürlerin Görev ve Yetkileri
+Temsil yetkisinin kullanılmasında aksi şirket sözleşmesinde belirtilmemişse çift imza kuralı geçerlidir. Limited şirketin tek müdürü varsa bunun imzası şirketi bağlaması için yeterlidir. Şirket adına imza yetkisini haiz kişiler şirketin unvanı altında imza atarlar. Şirket tarafından düzenlenecek belgelerde şirketin merkezi, sicile kayıtlı olduğu yer ve sicil numarası gösterilir. 
+Temsil yetkisinin sınırlandırılması, iyiniyet sahibi üçüncü kişilere karşı hüküm ifade etmez. Ancak, temsil yetkisinin sadece merkezin veya bir şubenin işlerine mahsus kılındığı veya birlikte kullanılmasına ilişkin tescil ve ilan edilen sınırlamalar geçerlidir. 
+Temsile veya yönetime yetkili olanların, görevlerini yaptıkları sırada işledikleri haksız fiillerden şirket sorumludur. Şirketin rücû hakkı saklıdır. 
+=== ppt/slides/slide18.xml
+Müdürlerin Hak ve Yükümlülükleri
+Şirket sözleşmesine konulacak hükümlere müdürlere kardan pay verilebileceği (TTK md. 577 f. 1) gibi huzur hakkı da tanınabilir. Müdürlerin ücreti ise genel kurul tarafından belirlenir (md. 616).
+Müdürler ve yönetimle görevli kişiler, görevlerini tüm özeni göstererek yerine getirmek ve şirketin menfaatlerini, dürüstlük kuralı çerçevesinde, gözetmekle yükümlüdürler. Buna sır saklama yükümlülüğü de ilave edilebilir. 
+Şirket sözleşmesinde aksi öngörülmemiş veya diğer tüm ortaklar yazılı olarak izin vermemişse, müdürler şirketle rekabet oluşturan bir faaliyette bulunamazlar. Şirket sözleşmesi ortakların onayı yerine ortaklar genel kurulunun onay kararını öngörebilir. 
+Müdürler ortaklara eşit şartlar altında eşit işlem yaparlar.
+=== ppt/slides/slide19.xml
+ Ortakların Hakları
+Ortaklara tanınmış oy hakkı esas sermaye paylarının itibarî değerine göre hesaplanır. Şirket sözleşmesinde daha yüksek bir tutar öngörülmemişse her yirmibeş Türk Lirası bir oy hakkı verir. 
+=== ppt/slides/slide20.xml
+ Ortakların Hakları
+Şirket sözleşmesi oy hakkını, itibarî değerden bağımsız olarak her esas sermaye payına bir oy hakkı düşecek şekilde de belirleyebilir. Bu hâlde en küçük esas sermaye payının itibarî değeri, diğer esas sermaye paylarının itibarî değerleri toplamının onda birinden az olamaz (md. 618 f. 2). 
+Ancak, şirket sözleşmesi ile birden fazla paya sahip ortakların oy hakları sınırlandırılabilir. 
+=== ppt/slides/slide21.xml
+ Ortakların Hakları
+Her ortak, müdürlerden, şirketin bütün işleri ve hesapları hakkında bilgi vermelerini isteyebilir ve belirli konularda inceleme yapabilir (md. 614 f. 1).
+ Ortağın, elde ettiği bilgileri şirketin zararına olacak şekilde kullanması tehlikesi varsa, müdürler, bilgi alınmasını ve incelemeyi gerekli ölçüde engelleyebilir; bu konuda ortağın başvurusu üzerine genel kurul karar verir (md. 614 f. 2). Genel kurul, bilgi alınmasını ve incelemeyi haksız yere engellerse, ortağın istemi üzerine mahkeme bu hususta karar verir. Mahkeme kararı kesindir (md. 614 f. 3).
+Limited şirket genel kurul kararlarına karşı ortağın kararın mahkemece iptaline ya da butlanına karar verilmesini isteme hakkı vardır. Bu konuda anonim şirkete ilişkin kurallar geçerli olacaktır (md. 622 f. 1).
+=== ppt/slides/slide22.xml
+ Ortakların Borçları
+Rekabet yasağı esasen sadece müdürler için konulmuştur. Bu yasağın ortakların bir kısmı veya tamamı için genişletilmesi mümkündür. Rekabet yasağının ihlal edilip edilmediği değerlendirilirken, işlem veya fiilin şirket amacına zarar verip vermediğine bakmak gerekir. Şirket amacına zarar vermediği sürece, esas sözleşmede öngörülmüşse şirket ortaklarının başka bir şirkete ortak olmasında bir sakınca olmayacaktır. 
+=== ppt/slides/slide23.xml
+Payın Devri
+Limited şirket esas sözleşmesinde aksine bir hüküm yoksa limited şirket payı ortaklardan birisine veya üçüncü bir şahsa devredilebilir. Ancak şirket sözleşmesiyle devrin tamamen yasaklanması veya daha ağır şartlara bağlanması da mümkündür. 
+Payın devri için devredenle devralan arasında yazılı şekilde bir devir sözleşmesi yapılmalıdır. Bu sözleşmede imzaların noter tarafından onaylanmış olması gerekir (md. 595). Payın devrinin şirket bakımından geçerli olabilmesi için şirkete bildirilmesi ve şirket genel kurulu tarafından onaylanması icap eder. Başvurudan itibaren üç ay içinde genel kurulun karar almaması onay verildiği anlamına gelir.
+=== ppt/slides/slide24.xml
+Payın Devri
+Şirket esas sözleşmesinde başka türlü düzenleme öngörülmemişse, ortaklar genel kurulu sebep göstermeksizin onay vermeyi reddedebilir. Şirket sözleşmesinde ek ödeme veya yan edim yükümlülükleri öngörüldüğü takdirde, devralanın ödeme gücü şüpheli görüldüğü için ondan istenen teminat verilmemişse, genel kurul şirket sözleşmesinde hüküm bulunmasa bile, onayı reddedebilir.
+Esas sermaye payının, miras, eşler arasındaki mal rejimine ilişkin hükümler veya icra yoluyla geçmesi hâllerinde, tüm haklar ve borçlar, genel kurulun onayına gerek olmaksızın, esas sermaye payını iktisap eden kişiye geçer (md. 596 f. 1). Şirket, iktisabın öğrenilmesinden itibaren üç ay içinde esas sermaye payının geçtiği kişiyi onaylamayı reddedebilir. 
+=== ppt/slides/slide25.xml
+Payın Devri
+Bunun için, şirketin, payları kendi veya ortağı ya da kendisi tarafından gösterilen üçüncü bir kişi hesabına, gerçek değeri üzerinden devralmayı, payın geçtiği kişiye önermesi şarttır (md. 596 f. 2). Şirket, üç ay içinde esas sermaye payının geçişini açıkça ve yazılı olarak reddetmemişse onayını vermiş sayılır (md. 596 f. 4).
+=== ppt/slides/slide26.xml
+ Şirketten Çıkma ve Çıkarılma
+ÇIKMA:
+Şirket sözleşmesi, ortaklara şirketten çıkma hakkını tanıyabilir, bu hakkın kullanılmasını belirli (örneğin genel kurul kararına) şartlara bağlayabilir (md. 638 f. 1). 
+Her ortak, haklı sebeplerin varlığında şirketten çıkmasına karar verilmesi için dava açabilir. Mahkeme istem üzerine, dava süresince, davacının ortaklıktan doğan hak ve borçlarından bazılarının veya tümünün dondurulmasına veya davacı ortağın durumunun teminat altına alınması amacıyla diğer önlemlere karar verebilir (md. 638 f. 2).
+ÇIKARMA:
+Çıkma şirketten ortağın kendi isteği ile ayrılması iken; çıkarılması isteği hilafına şirketten ayrılmasının sağlanmasıdır. TTK md. 640 iki tür çıkarma nedeninden bahsetmektedir:
+=== ppt/slides/slide27.xml
+ Şirketten Çıkma ve Çıkarılma
+1- Ya şirket sözleşmesinde, bir ortağın genel kurul kararı ile şirketten çıkarılabileceğine dair sebeplerin öngörülmesi
+2- Veya şirketin istemi üzerine ortağın mahkeme kararıyla haklı sebebe dayanılarak şirketten çıkarılması 
+Ortağın genel kurul tarafından şirketten çıkarılmasına dair karar kendisine noter aracılığıyla bildirilmelidir. Bildirimden itibaren üç ay içinde karara karşı ortağın mahkemeye iptal davası açmaya hakkı vardır (md. 640 f. 2).
+Ortak şirketten ayrıldığı takdirde, esas sermaye payının gerçek değerine uyan ayrılma akçesini isteme hakkına sahiptir. Şirket sözleşmesinde öngörülen ayrılma hakkı dolayısıyla, şirket sözleşmeleri ayrılma akçesini farklı bir şekilde düzenleyebilirler (md. 641).
+=== ppt/slides/slide28.xml
+ Limited Şirketin Sona Ermesi ve Tasfiyesi
+Limited şirketlerin sona erme nedenleri md. 636’da belirtilmiştir. Bunlar:
+Şirket sözleşmesinde öngörülen sona erme sebeplerinden birinin gerçekleşmesiyle.
+Genel kurul kararı ile.
+İflasın açılması ile.
+Kanunda öngörülen diğer sona erme hâllerinde.
+Uzun süreden beri şirketin kanunen gerekli organlarından biri mevcut değilse veya genel kurul toplanamıyorsa, ortaklardan veya şirket alacaklılarından birinin şirketin feshini istemesi üzerine şirket merkezinin bulunduğu yerdeki asliye ticaret mahkemesi, müdürleri dinleyerek şirketin, durumunu Kanuna uygun hâle getirmesi için bir süre belirler, buna rağmen durum düzeltilmezse, şirketin feshine karar verir.
+Haklı sebeplerin varlığında, her ortak mahkemeden şirketin feshini isteyebilir. Mahkeme, istem yerine, davacı ortağa payının gerçek değerinin ödenmesine ve davacı ortağın şirketten çıkarılmasına veya duruma uygun düşen ve kabul edilebilir diğer bir çözüme hükmedebilir. 
+=== ppt/slides/slide29.xml
+ Limited Şirketlere Uygulanacak Anonim Şirket Hükümleri
+Limited şirketlere uygulanacak anonim şirket hükümleri TTK md. 644’te belirlenmiştir:
+ Belgelerin ve beyanların kanuna aykırılığına ilişkin 549 uncu; sermaye hakkında yanlış beyanlar ve ödeme yetersizliğinin bilinmesi hakkında 550 nci; değer biçilmesinde yolsuzluğa dair 551 inci; kurucuların, yönetim kurulu üyelerinin, yöneticilerin ve tasfiye memurlarının sorumluluğunu düzenleyen 553 üncü; denetçilerin sorumluluğuna ilişkin 554 ilâ 561 inci maddeler.
+=== ppt/slides/slide30.xml
+ Limited Şirketlere Uygulanacak Anonim Şirket Hükümleri
+ Feshe ilişkin 353 üncü, şirkete karşı borçlanma yasağına dair 358 inci madde, ortak sıfatına sahip olmayan müdürlerin ve yakınlarının şirkete borçlanmasına ilişkin 395 inci maddenin ikinci fıkrasının birinci ve ikinci cümlesi hükümleri, kar payı avansına ilişkin 509 ncu maddenin üçüncü fıkrası,
+ Yönetim kurulu kararlarının butlanı hakkındaki 391 inci ve müdürlerin bilgi alma haklarına kıyas yolu ile uygulanmak üzere 392 nci madde.
+ Limited şirketlere de uygulanan 549 ilâ 551 inci maddelerine aykırı hareket edenler, 562 nci maddenin sekizinci ilâ onuncu fıkralarında öngörülen cezalarla cezalandırılırlar. 
+=== ppt/slides/slide31.xml
+ Limited Şirket İle Anonim Şirketin Karşılaştırılması
+Limited şirket anonim şirket gibi bir sermaye şirketidir. Dolayısıyla aynı kategoride yer alırlar. Ancak birbirlerinin aynı değildir. Her ikisi de kendine has özelliklere sahip birer ticaret şirketidir. Her ikisi arasındaki farkların daha iyi anlaşılabilmesi ve vurgulanabilmesi için konuya aşağıda değinilmiştir.
+ Her iki şirket de en az bir ortakla kurulabilirler. Anonim şirketlerde ortak sayısı bakımından herhangi bir sınır bulunmazken, limited şirkette ortak sayısı azami 50 (elli) kişidir.
+ Anonim şirkette esas sermaye ve kayıtlı sermaye sistemi vardır. Limited şirkette yalnızca esas sermaye sistemi vardır. Anonim şirkette esas sermaye sisteminde asgari sermaye 50.000 TL; kayıtlı sermaye sisteminde en az 100.000 TL’dir. Limited şirkette asgari esas sermaye tutarı 10.000 TL’dir.
+=== ppt/slides/slide32.xml
+ Limited Şirket İle Anonim Şirketin Karşılaştırılması
+ Anonim şirket iç ve dış kaynaklardan sermaye artırarak ve özellikle sermaye taahhüdü yoluyla yani dış kaynaklardan sermaye artırarak halka açılma imkanına sahipken, limited şirketlerde halka açıklık statüsüne yer yoktur.
+ Anonim şirketlerde payı temsil eden kıymetli evrak (nama veya hamiline yazılı) çıkarılabilirken, limited şirketlerde ortaklık payını temsil eden belge çıkarılsa bile ve bu nama yazılı olsa dahi kıymetli evrak niteliğinde değildir.
+ Anonim şirketlerde genel kurullarda toplantıda sermaye çoğunluğuna göre temsil esası geçerliyken, limited şirketlerde sermaye ve ortak sayısı itibarıyla çoğunluk ilkesi geçerlidir.
+ Anonim şirketlerde sermaye borcunu yerine getiren ortağın şirket borçlarından sorumluluğu bulunmazken, limited şirketlerde de esasen bu ilke geçerli olmakla birlikte istisnai olarak kamu borçlarından dolayı nihai noktada ortakların sermaye payı oranı ile sınırlı sorumluluğu ortaya çıkabilecektir.

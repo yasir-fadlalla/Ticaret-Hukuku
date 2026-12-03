@@ -101,7 +101,7 @@ export function Layout({ route, children }: { route: string[]; children: ReactNo
                     <BookOpen className={`mt-0.5 h-5 w-5 ${active ? 'text-accent-300' : 'text-ink-400'}`} />
                     <span className="flex-1">
                       <span className="block text-sm font-semibold">
-                        {f.id === 'file1' ? 'الملف الأول' : 'الملف الثاني'} <span className="font-tr text-ink-400">· {f.shortTitle}</span>
+                        {f.labelAr}
                       </span>
                       <span dir="ltr" className="block text-right font-tr text-[11px] leading-snug text-ink-300">
                         {f.titleTr}

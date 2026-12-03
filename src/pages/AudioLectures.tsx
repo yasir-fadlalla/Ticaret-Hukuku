@@ -41,7 +41,7 @@ export default function AudioLectures() {
       {/* File + Language Switcher */}
       <div className="card flex flex-wrap items-center justify-between gap-4 p-4">
         <div className="flex flex-wrap gap-2">
-          {files.map((f, idx) => {
+          {files.map((f) => {
             const active = f.id === selectedFile;
             const cnt = f.topics.filter((t) => p.listenedIds.includes(t.id)).length;
             return (
@@ -51,12 +51,12 @@ export default function AudioLectures() {
                   setSelectedFile(f.id);
                   setCurrentIdx(0);
                 }}
-                className={`rounded-xl px-4 py-2 text-right text-xs font-bold transition ${
+                className={`rounded-xl px-3.5 py-2 text-right text-xs font-bold transition ${
                   active ? 'bg-ink-900 text-white' : 'bg-ink-50 text-ink-700 hover:bg-ink-100'
                 }`}
               >
                 <div>
-                  {idx === 0 ? 'الملف الأول' : 'الملف الثاني'} ({cnt}/{f.topics.length} قسماً)
+                  {f.labelAr} ({cnt}/{f.topics.length})
                 </div>
                 <div dir="ltr" className={`font-tr text-[10px] ${active ? 'text-accent-300' : 'text-ink-400'}`}>
                   {f.titleTr}

@@ -1,0 +1,45 @@
+﻿# SOURCE: Slayt 17 TİCARET HUKUKU BİLGİSİ (Anonim Şirket Menkul Kıymetler Tasfiye Sona Erme Sorumluluk).pptx
+=== ppt/slides/slide1.xml
+TİCARET HUKUKU BİLGİSİ 
+Anonim Şirket 
+Menkul Kıymetler
+Sona Erme ve Tasfiye
+Sorumluluk
+=== ppt/slides/slide2.xml
+Anonim Şirketlerde Menkul Kıymetler
+Menkul kıymetler eski SPK tarafından tanımlanmıştır. Bu düzenlemede yer alan menkul kıymetler tanımının, mevcut düzenleme için de geçerli kabul edilmesi gerekir. Buna göre menkul kıymetler, ortaklık veya alacaklılık hakkı sağlayan, belli bir meblağı temsil eden, yatırım aracı olarak kullanılan, dönemsel gelir getiren, misli nitelikte, seri halinde çıkarılan, ibareleri aynı olan ve şartları Sermaye Piyasası Kurulunca belirlenen kıymetli evraktır (eski SPK md. 3 bent 2). 
+=== ppt/slides/slide3.xml
+ Pay (Hisse) Senetleri
+Anonim şirkette payı temsil etmek üzere çıkarılan ve kıymetli evrak niteliği taşıyan senetlerdir. Bunlar şirket tarafından çıkartılarak pay sahiplerine verilir. 
+Kanun hükmü uyarınca, pay senetleri nama veya hamiline olur (TTK md. 484, f. 1). Esas sözleşmede payların türünün yazılı olması bir zorunluluktur. Bedelleri tamamen ödenmemiş olan paylar için hamiline yazılı pay senetleri çıkarılamaz. Bu hükme aykırı olarak çıkarılanlar geçersizdir. 
+Pay senetlerinin birbirine dönüştürülmesi mümkündür. Yani hamiline yazılı pay senedi nama yazılıya ya da tersi şekilde nama yazılı olan hamiline yazılı olana dönüştürülebilir. Bunun için esas sözleşmenin değiştirilmesi gerekir (md. 485, f. 1). 
+Nama yazılı pay senetlerinin hamiline yazılı pay senetlerine dönüştürülmesinde payların bedellerinin tamamen ödenmiş olması şartı aranır (md. 485, f. 2). 
+=== ppt/slides/slide4.xml
+Pay senetlerinin basılması
+Pay senetlerinin bastırılması konusunda hamiline ve nama senetler bakımından farklı esaslar getirilmiştir. Paylar hamiline yazılı ise yönetim kurulu pay bedelinin tamamen ödenmesi tarihinden itibaren üç ay içinde pay senetlerini bastırıp pay sahiplerine dağıtmak zorundadır (TTK md. 486, f. 2, c. 1). Nama yazılı paylar bakımından senet bastırma zorunluluğu şirket sermayesinin yüzde onunu temsil eden pay sahipleri (azınlık) talepte bulunursa zorunludur (486, f. 3). 
+=== ppt/slides/slide5.xml
+Pay senedinin devri
+Payın devri, senet çıkarılmış olup olmamasına göre ve senedin nama ve hamiline olmasına göre farklı hükümlere ve sonuçlara bağlanmıştır. 
+=== ppt/slides/slide6.xml
+Pay senedinin devri
+Kaydi sisteme girmeyen çıplak payların devrinde sermaye borcu tamamen ödenmişse alacağın temliki hükümleri uygulanır ve yazılı bir temlik sözleşmesi gerekir. Bedeli henüz tamamen ödenmemiş payın devrinde ise, alacağın temliki ve borcun nakli hükümlerinin birlikte uygulanır. Yani yazılı bir temlik anlaşması ve şirketin onayı gerekir. Şirket bu onay için teminat isteyebilir (TTK md. 491, f. 1). 
+Hamiline yazılı pay senetleri yalnızca zilyetliğin nakli ile devredilir (TTK md. 489). Senedi belirtilen şekilde devralan, şirkete ve üçüncü kişilere karşı ortaklık sıfatını kazanır. 
+Kanunda veya esas sözleşmede aksi öngörülmedikçe, nama yazılı paylar, herhangi bir sınırlandırmaya bağlı olmaksızın devredilebilirler. Nama yazılı paylar, belli bir kişi adına yazılı olan, ciro ve zilyetliğin nakli ile devredilebilen kıymetli evraktır (TTK md. 490, f. 2). Ciro senet üzerine yapılan bir devir açıklamasıdır. Bunun beyaz ciro veya tam ciro olması mümkündür 
+=== ppt/slides/slide7.xml
+Devrin Şirkete Karşı Hüküm İfade Etmesi
+Nama yazılı pay senetlerinin devrinin şirkete karşı hüküm ifade edebilmesi için, ciro ve teslim yeterli değildir. Ayrıca pay defterine kayıt da gerekir. Pay defterine kayıt, devrin şirkete karşı geçerliliğini sağlar. 
+Bedeli tamamen ödenmemiş nama yazılı paylar, ancak şirketin onayı ile devrolunabilir. Bu husus pay devrinde kanuni bağlam olarak isimlendirilmektedir. Şirket, sadece, devralanın ödeme yeterliliği şüpheli ise ve şirketçe istenen teminat verilmemişse onay vermeyi reddedebilir (md. 491, f. 2). Nama yazılı senetler, esas sözleşmede aksine hüküm bulunmadıkça devredilebilirler. Esas sözleşmede (sadece esas sözleşmede), şirketin devri pay defterine kaydına ilişkin düzenlemeler getirilebilir (md. 492, f. 1). Böylece getirilen sınırlamanın sadece ortaklık onayı olacağı hüküm altına alınmış olmaktadır. Bu şartlara “bağlam kuralları”, bu tür senetlere de bağlı nama yazılı senet adı verilmektedir. Senedin borsaya kota edilmiş olup olmamasına göre farklı kurallara bağlanmıştır. 
+=== ppt/slides/slide8.xml
+Devrin Şirkete Karşı Hüküm İfade Etmesi
+Hamiline yazılı pay senetlerinde bağlam kuralı öngörülmesi mümkün değildir.
+Anonim şirket, nama yazılı pay senetleri sahiplerini ad, soyad ve adresleriyle birlikte pay defterine kaydeder. Hamiline yazılı pay senetleri pay defterine kaydedilmezler. Bu senetleri elinde bulunduran kimseler deftere kayıt olmaksızın pay sahibi sayılırlar. 
+=== ppt/slides/slide9.xml
+ İbra (Sorumluktan Kurtulma)
+İbra kararı menfi borç ikrarı (borçtan kurtarma) niteliğindedir. İbra, yapılan işlemlerin hukuka uygun olduğunun ve şirket açısından işin gereğine uygun olduğunun, genel kurul tarafından beyan edilmesidir. İbra kararı genel kurul kararıyla kaldırılamaz. İbraya ilişkin genel kurul kararının mahkemece iptali halinde ise ibra etki doğurmaz (md. 558, f. 2). 
+Şirket genel kurulunun, sorumluluktan ibraya ilişkin kararı, ibranın kapsadığı açıklanan maddî olaylara ilişkin olarak, şirketin, ibraya olumlu oy veren ve ibra kararını bilerek payı iktisap etmiş olan paysahiplerinin dava hakkını kaldırır. Diğer paysahiplerinin dava hakları ibra tarihinden itibaren altı ay geçmesiyle düşer.
+=== ppt/slides/slide10.xml
+Sorumluluk Davasında Zamanaşımı
+Sorumlu olanlara karşı tazminat istemek hakkı, davacının zararı ve sorumluyu öğrendiği tarihten itibaren iki ve her hâlde zararı doğuran fiilin meydana geldiği günden itibaren beş yıl geçmekle zamanaşımına uğrar. Şu kadar ki, bu fiil cezayı gerektirip, Türk Ceza Kanununa göre daha uzun dava zamanaşımına tabi bulunuyorsa, tazminat davasına da bu zamanaşımı uygulanır (md. 560) 
+=== ppt/slides/slide11.xml
+İbra Kararının Alınmasını Engellenmesi
+Kurucuların, yönetim kurulu üyelerinin, denetçilerin, şirketin kuruluşundan ve sermaye artırımından doğan sorumlulukları, şirketin tescili tarihinden itibaren dört yıl geçmedikçe sulh ve ibra yoluyla kaldırılamaz. Bu sürenin geçmesinden sonra da sulh ve ibra ancak genel kurulun onayıyla geçerlilik kazanır. Bununla beraber, esas sermayenin onda birini, halka açık şirketlerde yirmide birini temsil eden pay sahipleri sulh ve ibranın onaylanmasına karşı iseler, sulh ve ibra genel kurulca onaylanmaz (md. 559). 

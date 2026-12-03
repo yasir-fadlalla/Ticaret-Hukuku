@@ -77,7 +77,7 @@ export default function FilePage({ file, stage }: { file: FileData; stage?: stri
     <div className="space-y-6">
       <PageHeader
         icon={<BookOpen className="h-6 w-6" />}
-        titleAr={`${file.id === 'file1' ? 'الملف الأول' : 'الملف الثاني'}: ${file.titleAr}`}
+        titleAr={`${file.labelAr}: ${file.titleAr}`}
         titleTr={`${file.shortTitle} · ${file.titleTr}`}
         desc={file.sourceName}
       >
